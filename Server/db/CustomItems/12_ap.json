@@ -24,6 +24,11 @@
         "shortName": "12/70 SVAROG",
         "description": "A 12-gauge armor-piercing Slug shell developed by SVAROG. The shell is designed to penetrate armor, stopping vehicles and penetrating targets behind cover."
       },
+      "po": {
+        "name": "12/70 Balote Perfurante “SVAROG”",
+        "shortName": "12/70 SVAROG",
+        "description": "Cartucho calibre 12 com balote perfurante de blindagem desenvolvido pela SVAROG. Projetado para penetrar blindagem, parar veículos e atingir alvos atrás de cobertura."
+      },
       "ru": {
         "name": "12/70 бронебойная пуля \"СВАРОГ\"",
         "shortName": "12/70 СВАРОГ",

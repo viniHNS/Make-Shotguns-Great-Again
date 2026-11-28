@@ -1,0 +1,580 @@
+{
+  "85124e4f409be0759ef98003": {
+    "itemTplToClone": "60db29ce99594040e04c4a27",
+    "parentId": "617f1ef5e8b54b0998387733",
+    "handbookParentId": "5b5f794b86f77409407a7f92",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/weapons/mc255/weapon_ckib_mc_255_12g_container.bundle",
+        "rcid": ""
+      },
+      "ammoCaliber": "Caliber20g",
+      "defAmmo": "5a38ebd9c4a282000d722a5b",
+      "defMagType": "1e69c04fbed542a806cf89a3",
+      "Weight": 0.99,
+      "RecoilForceUp": 328,
+      "RecoilForceBack": 437,
+      "Slots": [
+        {
+          "_id": "ef0518cca3b1a4a34f6c5758",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "85124e4f409be0759ef98003",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": 0,
+                "Filter": [
+                  "1e69c04fbed542a806cf89a3"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": true
+        },
+        {
+          "_id": "2cfbb223284f1fba80c102e4",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "85124e4f409be0759ef98003",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "c3e269b1aa2850bbfb0f24a9"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "d981d079a867e8b9dc3fd00b",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "85124e4f409be0759ef98003",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "2435f2c6d8cb89121ea80320"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5a19048fe05e03dd649ec54e",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "85124e4f409be0759ef98003",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "60ed42ba988835bfdfe7057e"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        }
+      ],
+      "DoubleActionAccuracyPenalty": 0
+    },
+    "locales": {
+      "en": {
+        "name": "MTs-255-20 20ga shotgun",
+        "shortName": "MTs-255-20",
+        "description": "The 20 gauge version of the MTs-255 revolver shotgun, made by TsKIB SOO in Tula, with a five-round cylinder. Lighter than the MTs-255-12 and with less recoil. It uses its own 20 gauge cylinder, barrel, choke, stock and forestock."
+      },
+      "po": {
+        "name": "Escopeta MC-255-20 20ga",
+        "shortName": "MC-255-20",
+        "description": "Versão calibre 20 da escopeta-revólver MC-255, fabricada pela TsKIB SOO em Tula, com tambor de cinco munições. Mais leve que a MC-255-12 e com menos recuo. Usa tambor, cano, choke, coronha e telha próprios de calibre 20."
+      },
+      "ru": {
+        "name": "Ружье МЦ-255-20 20к",
+        "shortName": "МЦ-255-20",
+        "description": "Вариант револьверного ружья МЦ-255 под 20 калибр производства ЦКИБ СОО (Тула) с пятизарядным барабаном. Легче МЦ-255-12 и с меньшей отдачей. Использует собственные барабан, ствол, чок, приклад и цевьё 20 калибра."
+      }
+    },
+    "fleaPriceRoubles": 15843,
+    "handbookPriceRoubles": 7200,
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoSecureFilters": false,
+    "addtoTraders": false
+  },
+  "c3e269b1aa2850bbfb0f24a9": {
+    "itemTplToClone": "612368f58b401f4f51239b33",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/barrels/barrel_mc255_755mm_12g.bundle",
+        "rcid": ""
+      },
+      "Weight": 1.395,
+      "Slots": [
+        {
+          "_id": "6371676a07a6003898c8c2e6",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "c3e269b1aa2850bbfb0f24a9",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "a4f92b9476b59e2739ff6eab"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "cbdcb47abcd145d5245522c6",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount",
+          "_parent": "c3e269b1aa2850bbfb0f24a9",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "609b9e31506cf869cf3eaf41",
+                  "5dfe14f30b92095fd441edaf"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "MTs-255-20 20ga 755mm barrel with rib",
+        "shortName": "MTs-255-20 755mm",
+        "description": "A 755mm ribbed 20 gauge barrel for the MTs-255-20. Made for the 20 gauge version only: it does not fit 12 gauge weapons."
+      },
+      "po": {
+        "name": "Cano de 755 mm 20ga com faixa da MC-255-20",
+        "shortName": "MC-255-20 755mm",
+        "description": "Cano de 755 mm com faixa calibre 20 para a MC-255-20. Feito só para a versão calibre 20: não serve nas armas de calibre 12."
+      },
+      "ru": {
+        "name": "Ствол 755мм с прицельной планкой для МЦ-255-20 20к",
+        "shortName": "МЦ-255-20 755мм",
+        "description": "Ствол 755мм с прицельной планкой 20 калибра для ружья МЦ-255-20. Подходит только к версии 20 калибра, к 12-калиберному оружию не подходит."
+      }
+    },
+    "fleaPriceRoubles": 7065,
+    "handbookPriceRoubles": 4710,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "faf52bd8605725cebf0d76e2": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 4710,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "a4f92b9476b59e2739ff6eab": {
+    "itemTplToClone": "619d36da53b4d42ee724fae4",
+    "parentId": "550aa4dd4bdc2dc9348b4569",
+    "handbookParentId": "5b5f72f786f77447ec5d7702",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/muzzle/muzzle_mc255_ckib_choke_12g.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "MTs-255-20 20ga choke",
+        "shortName": "MTs-20 choke",
+        "description": "The factory choke of the MTs-255-20 barrel."
+      },
+      "po": {
+        "name": "Choke 20ga da MC-255-20",
+        "shortName": "MC-20 choke",
+        "description": "Choke de fábrica do cano da MC-255-20."
+      },
+      "ru": {
+        "name": "Чок для МЦ-255-20 20к",
+        "shortName": "МЦ-20 чок",
+        "description": "Штатный чок ствола ружья МЦ-255-20."
+      }
+    },
+    "fleaPriceRoubles": 7029,
+    "handbookPriceRoubles": 1350,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "8212d1ba461933e0bc2dda25": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 1350,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "2435f2c6d8cb89121ea80320": {
+    "itemTplToClone": "612781056f3d944a17348d60",
+    "parentId": "55818a594bdc2db9688b456a",
+    "handbookParentId": "5b5f757486f774093e6cb507",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/stocks/stock_mc255_ckib_255_std_wood.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "MTs-255-20 wooden stock",
+        "shortName": "MTs-255-20 wood",
+        "description": "The factory wooden stock of the MTs-255-20. Made for the smaller 20 gauge receiver, it does not fit the 12 gauge version."
+      },
+      "po": {
+        "name": "Coronha de madeira da MC-255-20",
+        "shortName": "MC-255-20 madeira",
+        "description": "Coronha de madeira de fábrica da MC-255-20. Feita para a caixa menor de calibre 20, não serve na versão de calibre 12."
+      },
+      "ru": {
+        "name": "Приклад деревянный для МЦ-255-20",
+        "shortName": "МЦ-255-20 дер.",
+        "description": "Штатный деревянный приклад ружья МЦ-255-20. Сделан под уменьшенную ствольную коробку 20 калибра и к 12-калиберной версии не подходит."
+      }
+    },
+    "fleaPriceRoubles": 2078,
+    "handbookPriceRoubles": 1385,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "993e5f641efb34172dfe6835": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 1385,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "60ed42ba988835bfdfe7057e": {
+    "itemTplToClone": "6123649463849f3d843da7c4",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/handguards/handguard_mc255_ckib_255_std_wood.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "MTs-255-20 beechwood forestock",
+        "shortName": "MTs-255-20 beech",
+        "description": "The factory beechwood forestock of the MTs-255-20. Made for the smaller 20 gauge receiver, it does not fit the 12 gauge version."
+      },
+      "po": {
+        "name": "Telha de faia da MC-255-20",
+        "shortName": "MC-255-20 faia",
+        "description": "Telha de faia de fábrica da MC-255-20. Feita para a caixa menor de calibre 20, não serve na versão de calibre 12."
+      },
+      "ru": {
+        "name": "Цевье буковое для МЦ-255-20",
+        "shortName": "МЦ-255-20 бук",
+        "description": "Штатное буковое цевьё ружья МЦ-255-20. Сделано под уменьшенную ствольную коробку 20 калибра и к 12-калиберной версии не подходит."
+      }
+    },
+    "fleaPriceRoubles": 1720,
+    "handbookPriceRoubles": 1147,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "d234b3129d8ffca78d952a51": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 1147,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "1e69c04fbed542a806cf89a3": {
+    "itemTplToClone": "60dc519adf4c47305f6d410d",
+    "parentId": "610720f290b75a49ff2e5e25",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/magazines/mag_mc255_ckib_mc255_cylinder_std_12g_5.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "6415cb6bfad8b6af526ecb89",
+          "_mergeSlotWithChildren": false,
+          "_name": "camora_000",
+          "_parent": "1e69c04fbed542a806cf89a3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ],
+                "MaxStackCount": 1
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        },
+        {
+          "_id": "3340fe626f1ca4707cfc88bf",
+          "_mergeSlotWithChildren": false,
+          "_name": "camora_001",
+          "_parent": "1e69c04fbed542a806cf89a3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ],
+                "MaxStackCount": 1
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        },
+        {
+          "_id": "5855c7dced9c84079e0a36b9",
+          "_mergeSlotWithChildren": false,
+          "_name": "camora_002",
+          "_parent": "1e69c04fbed542a806cf89a3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ],
+                "MaxStackCount": 1
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        },
+        {
+          "_id": "4dadf23b4713d22175adede3",
+          "_mergeSlotWithChildren": false,
+          "_name": "camora_003",
+          "_parent": "1e69c04fbed542a806cf89a3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ],
+                "MaxStackCount": 1
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        },
+        {
+          "_id": "25fde9a09a13259632526094",
+          "_mergeSlotWithChildren": false,
+          "_name": "camora_004",
+          "_parent": "1e69c04fbed542a806cf89a3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ],
+                "MaxStackCount": 1
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Cartridges": [
+        {
+          "_id": "4f5f00fa05ed82f900dd5679",
+          "_max_count": 5,
+          "_name": "cartridges",
+          "_parent": "1e69c04fbed542a806cf89a3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "MTs-255-20 20ga cylinder",
+        "shortName": "255-20 cyl.",
+        "description": "The five-round 20 gauge cylinder of the MTs-255-20."
+      },
+      "po": {
+        "name": "Tambor 20ga da MC-255-20",
+        "shortName": "255-20 tambor",
+        "description": "Tambor de cinco munições calibre 20 da MC-255-20."
+      },
+      "ru": {
+        "name": "Барабан 20к для МЦ-255-20",
+        "shortName": "255-20 бар.",
+        "description": "Пятизарядный барабан 20 калибра для ружья МЦ-255-20."
+      }
+    },
+    "fleaPriceRoubles": 1688,
+    "handbookPriceRoubles": 1125,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "f94f4a624d8d34ec9738fd02": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 1125,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

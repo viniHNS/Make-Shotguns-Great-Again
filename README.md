@@ -4,7 +4,7 @@
 
 Shotguns done right for SPT 4.1.6: better vanilla shotguns, new guns, attachments and ammo, Dragon's Breath sparks, and a malfunction overhaul.
 
-![Version](https://img.shields.io/badge/version-1.20.0-orange?style=flat)
+![Version](https://img.shields.io/badge/version-1.21.0-orange?style=flat)
 ![SPT](https://img.shields.io/badge/SPT-4.1.6-blue?style=flat)
 ![WTT-CommonLib](https://img.shields.io/badge/WTT--CommonLib-3.0.6-purple?style=flat)
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=flat&logo=dotnet)
@@ -30,7 +30,7 @@ Shotguns done right for SPT 4.1.6: better vanilla shotguns, new guns, attachment
 - **Mossberg 590A1**: takes the Kiba Arms SPRM rail mount and a new [threaded barrel](#new-attachments) for chokes and suppressors.
 - **MP-18 (7.62x54R)**: takes a new [threaded barrel](#new-attachments) for muzzle brakes and suppressors.
 - **ETMI-019 and Kiba Arms SPRM**: fit more optics and mounts.
-- **AA-12**: higher rate of fire.
+- **AA-12**: higher rate of fire, with the shot sound matched to it; the threaded barrels take more 12ga muzzle adapters, and a suppressed AA-12 now sounds like a suppressed 12 gauge.
 - **Barrikada slug**: accuracy raised to match the other 12ga slugs.
 
 **Client**
@@ -40,13 +40,14 @@ Shotguns done right for SPT 4.1.6: better vanilla shotguns, new guns, attachment
 - **Dragon's Breath effect**: firing 12/70 'Hellfire' spawns incendiary sparks at the muzzle.
 - **KS-23 optics fix**: optics on the KS-23 rail now hit where the reticle points.
 - **MP-18 suppressed sound**: a suppressed MP-18 now sounds suppressed. The game had the sound in the wrong slot of the weapon.
+- **AA-12 sound**: the AA-12 fires with its own shot sound, matched to its higher rate of fire, and a suppressed AA-12 uses a suppressed 12 gauge sound instead of the SMG sound the game gave it. The sound banks load from `BepInEx/plugins/makeshotgunsgreatagain/`.
 - **Buckshot from any gun**: buckshot fired from non-shotguns (like the 5.45x39 Svalka from an AK) spreads its pellets instead of hitting a single point.
 - **Forced malfunction keys (debug)**: enable the option in the F12 menu and press Numpad 1–5 to force a misfire, jam, hard slide, soft slide or feed failure on your next shot. Off by default; press the same key again to cancel. Bots are never affected.
 - **Three-barrel support**: guns with three barrels fire each chamber in turn, with the shot and the muzzle flash coming out of the barrel that fired (used by the Chiappa Triple Crown).
 
 **New content**
 
-- 19 [guns](#new-guns), 56 [attachments](#new-attachments) and 20 [ammo items](#new-ammo), available through traders and Workbench crafts where applicable.
+- 24 [guns](#new-guns), 99 [attachments](#new-attachments) and 20 [ammo items](#new-ammo), available through traders and Workbench crafts where applicable.
 - Names and descriptions in English, Portuguese and Russian.
 - Six quests: three Skier jobs unlock the VR80 builds, and Jaeger's Hunter's Dream unlocks the new .700 Nitro loads.
 - Scavs can spawn with the MP-12 and MP-700 and load FRAG-12, Hellfire and .700 Nitro rounds. Tagilla can load Hellfire.
@@ -60,6 +61,7 @@ Install [WTT-CommonLib](https://github.com/GrooveypenguinX/WTT-CommonLib) **3.0.
 ```
 <game folder>/
 ├── BepInEx/plugins/makeshotgunsgreatagain.dll
+├── BepInEx/plugins/makeshotgunsgreatagain/   sound banks used by the client
 └── SPT_Runtime/user/mods/makeshotgunsgreatagain/
     ├── makeshotgunsgreatagain.dll
     ├── bundles.json
@@ -86,7 +88,7 @@ Both parts are required: the server adds the items and the client handles the ef
 | Taurus Raging Judge .410 revolver | .410/76, .410/65 | Jaeger LL2 (65,000 ₽) |
 | Bailiff 410 revolver | .410/76, .410/65 | Jaeger LL2 (48,000 ₽) |
 | Remington Model 7188 12ga select-fire shotgun | 12/70 | Peacekeeper LL3 ($785), or barter for an MP-153, 2 Gunpowder "Hawk" and 1 Weapon parts |
-| TTI JW4 Dracarys GEN-12 12ga semi-automatic shotgun | 12/70 | Peacekeeper LL3 ($1,100), in JW4 Grey, Black or FDE |
+| TTI JW4 Dracarys GEN-12 12ga semi-automatic shotgun | 12/70 | Peacekeeper LL3 ($1,100), in JW4 Grey, Black or FDE. The **Shorty** build (4.5" barrel, 4" M-LOK handguard, JW4 Grey) is sold at Peacekeeper LL3 too ($1,050) |
 | Mossberg 590M 12ga pump-action shotgun | 12/70 | Peacekeeper LL2 ($550) |
 | Saiga-12 "Spike" 12ga bullpup shotgun | 12/70 | Mechanic LL2 (80,000 ₽) |
 | KS-23K 23x75 bullpup shotgun | 23x75 | Prapor LL3 (78,000 ₽) |
@@ -97,6 +99,14 @@ Both parts are required: the server adds the items and the client handles the ef
 | TOZ KS-23S 23x75 semi-automatic shotgun | 23x75 | Prapor LL4 (88,000 ₽; limit 2). 
 | Iver Johnson Champion 12ga single-barrel shotgun | 12/70 | Jaeger LL1 (14,000 ₽; limit 2).
 | ATI Omni Hybrid Maxx .410 semi-automatic shotgun | .410/65 | Jaeger LL2 (52,000 ₽; limit 2). 
+| Remington Model 870 20ga pump-action shotgun | 20/70 | Skier LL1 (25,442 ₽; limit 5) |
+| Mossberg 590 20ga pump-action shotgun | 20/70 | Peacekeeper LL1 ($202; limit 10) |
+| MTs-255-20 20ga shotgun | 20/70 | Jaeger LL1 (15,987 ₽; limit 5) |
+| Saiga-20K 20ga semi-automatic shotgun | 20/70 | Jaeger LL1 (19,179 ₽; limit 5) |
+| MP-155 20ga semi-automatic shotgun | 20/70 | Jaeger LL1 (26,209 ₽; limit 5) |
+
+The 20ga guns fire the game's own 20/70 rounds.
+
 
 ## Quests
 
@@ -141,6 +151,10 @@ Completing a quest unlocks its purchase offer; the trader loyalty requirement st
 | TTI Dracarys GEN-12 handguard (JW4 Grey, Black, FDE) | Peacekeeper LL3 ($110 each) |
 | Dracarys GEN-12 12ga 267mm barrel | Peacekeeper LL3 ($190) |
 | Dracarys GEN-12 12ga 457mm barrel | Peacekeeper LL3 ($260) |
+| Dracarys GEN-12 12ga 178mm (7") barrel | Peacekeeper LL3 ($165) |
+| Dracarys GEN-12 12ga 114mm (4.5") barrel | Peacekeeper LL3 ($150) |
+| TTI Dracarys GEN-12 6" M-LOK handguard (JW4 Grey, Black, FDE) | Peacekeeper LL3 ($90 each) |
+| TTI Dracarys GEN-12 4" M-LOK handguard (JW4 Grey, Black, FDE) | Peacekeeper LL3 ($75 each) |
 | TTI Dracarys 12ga compensator | Peacekeeper LL3 ($95) |
 | AR-15 BCM GUNFIGHTER Mod 0 stock | Peacekeeper LL3 ($85) |
 | AR-15 BCM GUNFIGHTER Mod 3 pistol grip | Peacekeeper LL3 ($50) |
@@ -164,6 +178,41 @@ Completing a quest unlocks its purchase offer; the trader loyalty requirement st
 | ATI Omni Hybrid 13-inch KeyMod handguard (one rail section per side, no foregrip) | Jaeger LL2 (9,000 ₽; limit 5) |
 | ATI Omni Hybrid .410 5-round magazine | Jaeger LL2 (4,000 ₽; limit 10) |
 | ATI Omni Hybrid .410 15-round magazine | Jaeger LL2 (9,000 ₽; limit 10) |
+| M870 20ga 508mm barrel with a fixed sight | Skier LL1 (6,386 ₽; limit 3) |
+| M870 20ga 355mm barrel | Skier LL1 (2,757 ₽) |
+| M870 20ga 508mm barrel | Skier LL1 (7,784 ₽) |
+| M870 20ga 660mm vent rib barrel | Mechanic LL1 (10,661 ₽; limit 3) |
+| M870 20ga sawed-off 325mm barrel | Mechanic LL1 (4,195 ₽; limit 3) |
+| M870 20ga SPS polymer stock | Skier LL1 (1,114 ₽) |
+| M870 20ga SpeedFeed Short handguard | Mechanic LL2 (1,052 ₽; limit 3) |
+| M870 20ga 4-shell magazine cap | Skier LL1 (772 ₽) |
+| M870 20ga 7-shell magazine | Mechanic LL1 (1,259 ₽; limit 10) |
+| M870 20ga 10-shell magazine | Mechanic LL2 (1,833 ₽; limit 10) |
+| Mossberg 590 20ga 20 inch barrel | Peacekeeper LL1 ($61) |
+| Mossberg 590 20ga polymer stock | Peacekeeper LL1 ($9) |
+| Mossberg 590 20ga SpeedFeed short handguard | Peacekeeper LL1 ($9) |
+| Mossberg 590 20ga 8-shell magazine cap | Peacekeeper LL1 ($9) |
+| MTs-255-20 20ga 755mm barrel with rib | Jaeger LL1 (4,710 ₽) |
+| MTs-255-20 20ga choke | Jaeger LL1 (1,350 ₽) |
+| MTs-255-20 wooden stock | Jaeger LL1 (1,385 ₽) |
+| MTs-255-20 beechwood forestock | Jaeger LL1 (1,147 ₽) |
+| MTs-255-20 20ga cylinder | Jaeger LL1 (1,125 ₽) |
+| Saiga-20 thread protector | Jaeger LL1 (553 ₽; limit 5) |
+| SilencerCo Salvo 12 Saiga-20 thread adapter | Mechanic LL3 (600 ₽; limit 3) |
+| Saiga-20 dust cover | Jaeger LL1 (941 ₽; limit 3) |
+| Saiga-20 polymer handguard | Jaeger LL1 (1,100 ₽; limit 3) |
+| Saiga-20 rear sight | Jaeger LL1 (315 ₽; limit 3) |
+| Saiga-20 20ga 5-round magazine | Jaeger LL1 (1,334 ₽; limit 10) |
+| Saiga-20 20ga 8-round magazine | Jaeger LL1 (2,914 ₽; limit 10) |
+| MP-155 20ga 510mm barrel | Jaeger LL1 (5,518 ₽; limit 5) |
+| MP-155 20ga walnut stock | Jaeger LL1 (1,023 ₽; limit 5) |
+| MP-155 20ga walnut forestock | Jaeger LL1 (1,441 ₽; limit 5) |
+| MP-155 20ga 6-shell magazine | Jaeger LL1 (962 ₽; limit 5) |
+| Remington Tactical Choke 20ga | Skier LL1 (2,401 ₽; limit 5) |
+| SilencerCo Salvo 12 20ga choke adapter | Mechanic LL1 (900 ₽; limit 4) |
+| ME Cylinder 20ga muzzle adapter | Jaeger LL1 (1,694 ₽; limit 3) |
+| GK-02 20ga muzzle brake | Jaeger LL1 (3,187 ₽; limit 3) |
+| Tromix Monster Claw 20ga muzzle brake | Mechanic LL2 (6,598 ₽; limit 3) |
 
 
 ---
@@ -253,6 +302,13 @@ The file is in `SPT_Runtime/user/mods/makeshotgunsgreatagain/config/`. Restart t
 | `enableBotsUseFrag12` | `true` | Bots can load FRAG-12 rounds |
 | `enableBotsUseDragonBreath` | `true` | Bots can load Hellfire (Dragon's Breath) rounds |
 | `enableDebugLogs` | `false` | Log the mod's changes to the server console. Off, the mod writes nothing to the server log except errors |
+| `aa12MuzzleDevices` | `true` | AA-12 342mm and 417mm threaded barrels also take the ME Cylinder muzzle adapter, the Remington Tactical Choke and the SilencerCo Salvo 12 choke adapter |
+| `ammoStackSizes` → `12ga` | `20` | Stack size of the mod's 12/70 rounds |
+| `ammoStackSizes` → `.410` | `20` | Stack size of the mod's .410/76 and .410/65 rounds |
+| `ammoStackSizes` → `.700 Nitro` | `10` | Stack size of the .700 Nitro Express rounds |
+| `ammoStackSizes` → `5.45x39` | `60` | Stack size of the 5.45x39mm "Svalka" buckshot |
+
+SVM (Server Value Modifier) and other mods that change ammo stacks find each round by its internal name, which never matches the rounds added by this mod or by any other WTT-based mod. Set the mod's rounds here; SVM keeps handling the game's own ammo.
 
 ---
 
@@ -293,12 +349,15 @@ Make-Shotguns-Great-Again/
 │           └── GlobalPresets/          default weapon builds
 └── Client/                             BepInEx plugin (netstandard2.1)
     ├── makeshotgunsgreatagain.cs       F12 settings
+    ├── Assets/                         sound banks, copied to BepInEx/plugins/makeshotgunsgreatagain/
     └── Patches/
+        ├── AA12SoundPatch.cs                              AA-12 shot sounds
         ├── BuckshotDispersionPatch.cs                     pellet spread from non-shotguns
         ├── CanResolveMalfunctionsWithoutInspectionPatch.cs
         ├── DragonBreathMuzzlePatch.cs                     Dragon's Breath sparks
         ├── DragonBreathPatch.cs
         ├── ForceMalfunctionPatch.cs                       forced malfunction hotkeys
+        ├── Gen12FaSoundPatch.cs                           600 rpm sound for full-auto weapons on the GEN-12 container
         ├── KS23MountAlignmentPatch.cs                     KS-23 optics fix
         ├── MP18SilencedSoundPatch.cs                      MP-18 suppressed sound
         ├── MultiBarrelFireportsPatch.cs                   three-barrel guns
@@ -318,7 +377,7 @@ Make-Shotguns-Great-Again/
 - Remington 7188 model,  KS-23K, Monolith Arms P-12, Dracarys GEN-12 : Akinaro (CGTrader)
 - Saiga Spike: Warface.
 - Bailiff 410: Rainbow Six Siege.
-- Taurus Raging Judge model: Hired Ops. 
+- Taurus Raging Judge model: Hired Ops.
 - Mossberg 590M model: thred (CGTrader).
 - [Gcr357](https://sp-mod.com/user/105157/gcr357) for help with some models.
 

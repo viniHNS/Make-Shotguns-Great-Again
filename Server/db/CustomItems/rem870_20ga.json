@@ -1,0 +1,832 @@
+{
+  "6bc647295268317b11ba9a99": {
+    "itemTplToClone": "5a7828548dc32e5a9c28b516",
+    "parentId": "5447b6094bdc2dc3278b4567",
+    "handbookParentId": "5b5f794b86f77409407a7f92",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/weapons/m870/weapon_remington_model_870_12g_container.bundle",
+        "rcid": ""
+      },
+      "ammoCaliber": "Caliber20g",
+      "defAmmo": "5a38ebd9c4a282000d722a5b",
+      "defMagType": "40af0c21a01a0cefbc3c023f",
+      "Weight": 0.99,
+      "RecoilForceUp": 357,
+      "RecoilForceBack": 424,
+      "Slots": [
+        {
+          "_id": "cda0e8dd1c15b1aeb78871bf",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "6bc647295268317b11ba9a99",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "66c4524b9ce9a00f6a05471d",
+                  "34e1b9aed4b1fdccdb39b6d3",
+                  "7aa86af358e997ae1dfa8bb4",
+                  "e9450bca07828a42188fa300",
+                  "3026a436838f29054b6b1720"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5c949802a40bf20e2623e64a",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "6bc647295268317b11ba9a99",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "da1e1d4cab26ca1bdee81dcf"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "8a84cff17db9bad2592c36a4",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "6bc647295268317b11ba9a99",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": 0,
+                "Filter": [
+                  "40af0c21a01a0cefbc3c023f",
+                  "1eb9ad20b31cbd5b6b6dbdd8",
+                  "0726021306d99482627c94ce"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": true
+        },
+        {
+          "_id": "747437cbb083e12fa5f2aedf",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "6bc647295268317b11ba9a99",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6745ba6175292f7420032730"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        }
+      ],
+      "Chambers": [
+        {
+          "_id": "b23f11fd7df3b89bd8216f9b",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "6bc647295268317b11ba9a99",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Remington Model 870 20ga pump-action shotgun",
+        "shortName": "M870 20ga",
+        "description": "The 20 gauge version of the Remington Model 870 pump-action shotgun, built on the smaller 20 gauge receiver. Lighter and softer-shooting than the 12 gauge, it is a common choice for home defense and hunting. It takes only 20 gauge barrels, magazine tubes, stocks and forends: the 12 gauge parts do not fit."
+      },
+      "po": {
+        "name": "Escopeta de ação por bombeamento Remington Model 870 20ga",
+        "shortName": "M870 20ga",
+        "description": "Versão calibre 20 da escopeta de ação por bombeamento Remington Model 870, montada na caixa menor de calibre 20. Mais leve e com menos recuo que a de calibre 12, é muito usada para defesa doméstica e caça. Aceita só canos, tubos de carregador, coronhas e telhas de calibre 20: as peças de calibre 12 não servem."
+      },
+      "ru": {
+        "name": "Помповое ружье Remington Model 870 20к",
+        "shortName": "M870 20к",
+        "description": "Вариант помпового ружья Remington Model 870 под 20 калибр, собранный на уменьшенной ствольной коробке. Легче и мягче по отдаче, чем 12-калиберная версия; популярен для самообороны и охоты. Совместим только со стволами, магазинами, прикладами и цевьями 20 калибра: детали 12 калибра не подходят."
+      }
+    },
+    "fleaPriceRoubles": 81892,
+    "handbookPriceRoubles": 11402,
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoSecureFilters": false,
+    "addtoTraders": false
+  },
+  "66c4524b9ce9a00f6a05471d": {
+    "itemTplToClone": "5a787ebcc5856700142fdd98",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/barrels/barrel_870_express_rifle_sights_fixed_improved_cylinder_508mm.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.9,
+      "Slots": [
+        {
+          "_id": "802f94cf2e499aa037f7593d",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "66c4524b9ce9a00f6a05471d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "436f8124763327e90d0e9910",
+                  "ef55024e9f8c90b774307d5a"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "M870 20ga 508mm barrel with a fixed sight",
+        "shortName": "M870-20 508mm FS",
+        "description": "A 508mm (20 inch) 20 gauge barrel for the Remington Model 870 20ga. Made for the 20 gauge version only: it does not fit 12 gauge weapons."
+      },
+      "po": {
+        "name": "Cano de 508 mm 20ga da M870 com massa de mira",
+        "shortName": "M870-20 508mm MM",
+        "description": "Cano de 508 mm (20 polegadas) calibre 20 para a Remington Model 870 20ga. Feito só para a versão calibre 20: não serve nas armas de calibre 12."
+      },
+      "ru": {
+        "name": "Ствол 508мм с механическим прицелом для M870 20к",
+        "shortName": "M870-20 508мм ПР",
+        "description": "Ствол 508мм (20 дюймов) 20 калибра для ружья Remington Model 870 20к. Подходит только к версии 20 калибра, к 12-калиберному оружию не подходит."
+      }
+    },
+    "fleaPriceRoubles": 8328,
+    "handbookPriceRoubles": 5552,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "58330581ace78e27b8b10cee": {
+        "3a520e28739a0d1e79f1b3d8": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 6386,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "34e1b9aed4b1fdccdb39b6d3": {
+    "itemTplToClone": "5a787f25c5856700186c4ab9",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/barrels/barrel_870_extra_barrel_355mm.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.72
+    },
+    "locales": {
+      "en": {
+        "name": "M870 20ga 355mm barrel",
+        "shortName": "M870-20 355mm",
+        "description": "A 355mm (14 inch) 20 gauge barrel for the Remington Model 870 20ga. Made for the 20 gauge version only: it does not fit 12 gauge weapons."
+      },
+      "po": {
+        "name": "Cano de 355 mm 20ga da M870",
+        "shortName": "M870-20 355mm",
+        "description": "Cano de 355 mm (14 polegadas) calibre 20 para a Remington Model 870 20ga. Feito só para a versão calibre 20: não serve nas armas de calibre 12."
+      },
+      "ru": {
+        "name": "Ствол 355мм для M870 20к",
+        "shortName": "M870-20 355мм",
+        "description": "Ствол 355мм (14 дюймов) 20 калибра для ружья Remington Model 870 20к. Подходит только к версии 20 калибра, к 12-калиберному оружию не подходит."
+      }
+    },
+    "fleaPriceRoubles": 65625,
+    "handbookPriceRoubles": 2757,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "58330581ace78e27b8b10cee": {
+        "15054a24cf69a09da19a1060": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 2757,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "7aa86af358e997ae1dfa8bb4": {
+    "itemTplToClone": "5a787f7ac5856700177af660",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/barrels/barrel_870_fixed_improved_cylinder_508mm.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.72,
+      "Slots": [
+        {
+          "_id": "8f8bc21d4ab70772d554e01f",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "7aa86af358e997ae1dfa8bb4",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "06056ea731c1afad42cd6ef6",
+                  "436f8124763327e90d0e9910",
+                  "ef55024e9f8c90b774307d5a"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "M870 20ga 508mm barrel",
+        "shortName": "M870-20 508mm",
+        "description": "A 508mm (20 inch) threaded-choke 20 gauge barrel for the Remington Model 870 20ga. Made for the 20 gauge version only: it does not fit 12 gauge weapons."
+      },
+      "po": {
+        "name": "Cano de 508 mm 20ga da M870",
+        "shortName": "M870-20 508mm",
+        "description": "Cano de 508 mm (20 polegadas) com rosca de choke calibre 20 para a Remington Model 870 20ga. Feito só para a versão calibre 20: não serve nas armas de calibre 12."
+      },
+      "ru": {
+        "name": "Ствол 508мм для M870 20к",
+        "shortName": "M870-20 508мм",
+        "description": "Ствол 508мм (20 дюймов) с резьбой под чок 20 калибра для ружья Remington Model 870 20к. Подходит только к версии 20 калибра, к 12-калиберному оружию не подходит."
+      }
+    },
+    "fleaPriceRoubles": 70415,
+    "handbookPriceRoubles": 7784,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "58330581ace78e27b8b10cee": {
+        "dc49718148fd6b9d80e00bae": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 7784,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "e9450bca07828a42188fa300": {
+    "itemTplToClone": "5a787fadc5856700155a6ca1",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/barrels/barrel_870_vent_rib_barrel_660mm.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.99,
+      "Slots": [
+        {
+          "_id": "c3e0608b1d02e4b0d8ab3952",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_scope",
+          "_parent": "e9450bca07828a42188fa300",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "609b9e31506cf869cf3eaf41"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "M870 20ga 660mm vent rib barrel",
+        "shortName": "M870-20 660mm",
+        "description": "A 660mm (26 inch) vent rib 20 gauge barrel for the Remington Model 870 20ga. Made for the 20 gauge version only: it does not fit 12 gauge weapons."
+      },
+      "po": {
+        "name": "Cano de 660 mm 20ga com faixa ventilada da M870",
+        "shortName": "M870-20 660mm",
+        "description": "Cano de 660 mm (26 polegadas) com faixa ventilada calibre 20 para a Remington Model 870 20ga. Feito só para a versão calibre 20: não serve nas armas de calibre 12."
+      },
+      "ru": {
+        "name": "Ствол 660мм для M870 20к",
+        "shortName": "M870-20 660мм",
+        "description": "Ствол 660мм (26 дюймов) с вентилируемой планкой 20 калибра для ружья Remington Model 870 20к. Подходит только к версии 20 калибра, к 12-калиберному оружию не подходит."
+      }
+    },
+    "fleaPriceRoubles": 15992,
+    "handbookPriceRoubles": 10661,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "77c83c13f803b14d33f0f678": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 10661,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "3026a436838f29054b6b1720": {
+    "itemTplToClone": "5a787fdfc5856700142fdd9a",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/barrels/barrel_870_vent_rib_barrel_cut_off_325mm.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.72,
+      "Slots": [
+        {
+          "_id": "751d277888174b0303b0e2ee",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_scope",
+          "_parent": "3026a436838f29054b6b1720",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "609b9e31506cf869cf3eaf41"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "M870 20ga sawed-off 325mm barrel",
+        "shortName": "M870-20 325mm",
+        "description": "A sawed-off 325mm 20 gauge barrel for the Remington Model 870 20ga. Made for the 20 gauge version only: it does not fit 12 gauge weapons."
+      },
+      "po": {
+        "name": "Cano serrado de 325 mm 20ga da M870",
+        "shortName": "M870-20 325mm",
+        "description": "Cano serrado de 325 mm calibre 20 para a Remington Model 870 20ga. Feito só para a versão calibre 20: não serve nas armas de calibre 12."
+      },
+      "ru": {
+        "name": "Ствол 325мм обрезанный для M870 20к",
+        "shortName": "M870-20 325мм",
+        "description": "Ствол обрезанный 325мм 20 калибра для ружья Remington Model 870 20к. Подходит только к версии 20 калибра, к 12-калиберному оружию не подходит."
+      }
+    },
+    "fleaPriceRoubles": 6292,
+    "handbookPriceRoubles": 4195,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "3cbb97d85afb21c73eee4d47": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 4195,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6745ba6175292f7420032730": {
+    "itemTplToClone": "5a7880d0c5856700142fdd9d",
+    "parentId": "55818a594bdc2db9688b456a",
+    "handbookParentId": "5b5f757486f774093e6cb507",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/stocks/stock_870_remington_sps_12g.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "M870 20ga SPS polymer stock",
+        "shortName": "M870-20 SPS",
+        "description": "The factory SPS polymer stock of the Remington Model 870 20ga. Made for the smaller 20 gauge receiver, it does not fit the 12 gauge version."
+      },
+      "po": {
+        "name": "Coronha de polímero SPS da M870 20ga",
+        "shortName": "M870-20 SPS",
+        "description": "Coronha de polímero SPS de fábrica da Remington Model 870 20ga. Feita para a caixa menor de calibre 20, não serve na versão de calibre 12."
+      },
+      "ru": {
+        "name": "Приклад полимерный SPS для M870 20к",
+        "shortName": "M870-20 SPS",
+        "description": "Штатный полимерный приклад SPS ружья Remington Model 870 20к. Сделан под уменьшенную ствольную коробку 20 калибра и к 12-калиберной версии не подходит."
+      }
+    },
+    "fleaPriceRoubles": 1672,
+    "handbookPriceRoubles": 1114,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "58330581ace78e27b8b10cee": {
+        "9c85099d4f05793a6257a89d": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 1114,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "da1e1d4cab26ca1bdee81dcf": {
+    "itemTplToClone": "5a788089c5856700142fdd9c",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/handguards/handguard_870_remington_12g_speedfeed_short.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "M870 20ga SpeedFeed Short handguard",
+        "shortName": "870-20 SFeed",
+        "description": "The factory SpeedFeed Short pump forend of the Remington Model 870 20ga. Made for the smaller 20 gauge receiver, it does not fit the 12 gauge version."
+      },
+      "po": {
+        "name": "Telha SpeedFeed Short da M870 20ga",
+        "shortName": "870-20 SFeed",
+        "description": "Telha SpeedFeed Short de fábrica da Remington Model 870 20ga. Feita para a caixa menor de calibre 20, não serve na versão de calibre 12."
+      },
+      "ru": {
+        "name": "Цевье SpeedFeed Short для M870 20к",
+        "shortName": "870-20 SFeed",
+        "description": "Штатное цевьё SpeedFeed Short ружья Remington Model 870 20к. Сделано под уменьшенную ствольную коробку 20 калибра и к 12-калиберной версии не подходит."
+      }
+    },
+    "fleaPriceRoubles": 5374,
+    "handbookPriceRoubles": 1052,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "ef7769a219d9ff016153e184": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 1052,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "40af0c21a01a0cefbc3c023f": {
+    "itemTplToClone": "5a7882dcc5856700177af662",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/magazines/mag_870_remington_magazie_cap_12g_4.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "622cd52f49a63a3ccfe86a40",
+          "_max_count": 4,
+          "_name": "cartridges",
+          "_parent": "40af0c21a01a0cefbc3c023f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "M870 20ga 4-shell magazine cap",
+        "shortName": "M870-20x4",
+        "description": "A 4-shell 20 gauge magazine tube for the Remington Model 870 20ga."
+      },
+      "po": {
+        "name": "Tampa de carregador de 4 munições 20ga da M870",
+        "shortName": "M870-20x4",
+        "description": "Tubo de carregador de 4 munições calibre 20 para a Remington Model 870 20ga."
+      },
+      "ru": {
+        "name": "Затычка магазина на 4 патрона 20к для M870",
+        "shortName": "M870-20x4",
+        "description": "Подствольный магазин на 4 патрона 20 калибра для ружья Remington Model 870 20к."
+      }
+    },
+    "fleaPriceRoubles": 29711,
+    "handbookPriceRoubles": 772,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "58330581ace78e27b8b10cee": {
+        "88b5dde92906c32c6812ea3f": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 772,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "0726021306d99482627c94ce": {
+    "itemTplToClone": "5a78830bc5856700137e4c90",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/magazines/mag_870_remington_magazie_extension_12g_7.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "86f0c65becf3995ed5f308b7",
+          "_max_count": 7,
+          "_name": "cartridges",
+          "_parent": "0726021306d99482627c94ce",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "M870 20ga 7-shell magazine",
+        "shortName": "M870-20x7",
+        "description": "A 7-shell 20 gauge magazine tube for the Remington Model 870 20ga."
+      },
+      "po": {
+        "name": "Carregador de 7 munições 20ga da M870",
+        "shortName": "M870-20x7",
+        "description": "Tubo de carregador de 7 munições calibre 20 para a Remington Model 870 20ga."
+      },
+      "ru": {
+        "name": "Магазин на 7 патронов 20к для M870",
+        "shortName": "M870-20x7",
+        "description": "Подствольный магазин на 7 патронов 20 калибра для ружья Remington Model 870 20к."
+      }
+    },
+    "fleaPriceRoubles": 7500,
+    "handbookPriceRoubles": 1259,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "55d69dd15b09cad14f23bb52": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 10
+          },
+          "barters": [
+            {
+              "count": 1259,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "1eb9ad20b31cbd5b6b6dbdd8": {
+    "itemTplToClone": "5a78832ec5856700155a6ca3",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/magazines/mag_870_remington_magazie_extension_12g_10.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "cf96557b345511286396b8fa",
+          "_max_count": 10,
+          "_name": "cartridges",
+          "_parent": "1eb9ad20b31cbd5b6b6dbdd8",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "M870 20ga 10-shell magazine",
+        "shortName": "M870-20x10",
+        "description": "A 10-shell 20 gauge magazine tube for the Remington Model 870 20ga."
+      },
+      "po": {
+        "name": "Carregador de 10 munições 20ga da M870",
+        "shortName": "M870-20x10",
+        "description": "Tubo de carregador de 10 munições calibre 20 para a Remington Model 870 20ga."
+      },
+      "ru": {
+        "name": "Магазин на 10 патронов 20к для M870",
+        "shortName": "M870-20x10",
+        "description": "Подствольный магазин на 10 патронов 20 калибра для ружья Remington Model 870 20к."
+      }
+    },
+    "fleaPriceRoubles": 10654,
+    "handbookPriceRoubles": 1833,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "e29a3d9e05b16ff53d08b02f": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 10
+          },
+          "barters": [
+            {
+              "count": 1833,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

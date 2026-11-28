@@ -1,0 +1,41 @@
+{
+  "c7d76bf3dab02818002fd718": {
+    "_id": "c7d76bf3dab02818002fd718",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Remington 870 20ga",
+    "_encyclopedia": "6bc647295268317b11ba9a99",
+    "_parent": "d2ac5f831a72d5144a3b60ba",
+    "_items": [
+      {
+        "_id": "d2ac5f831a72d5144a3b60ba",
+        "_tpl": "6bc647295268317b11ba9a99",
+        "upd": {}
+      },
+      {
+        "_id": "ac13027babf2c89b870aa723",
+        "_tpl": "7aa86af358e997ae1dfa8bb4",
+        "parentId": "d2ac5f831a72d5144a3b60ba",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "1eb027d2d7c9b5b3ca69b6ed",
+        "_tpl": "da1e1d4cab26ca1bdee81dcf",
+        "parentId": "d2ac5f831a72d5144a3b60ba",
+        "slotId": "mod_handguard"
+      },
+      {
+        "_id": "b81e93cdf6ba9d93a0e5f9cc",
+        "_tpl": "40af0c21a01a0cefbc3c023f",
+        "parentId": "d2ac5f831a72d5144a3b60ba",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "9dd4af1a7a8d7c273076b908",
+        "_tpl": "6745ba6175292f7420032730",
+        "parentId": "d2ac5f831a72d5144a3b60ba",
+        "slotId": "mod_stock"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "d3b76673c12e97f6d5f8cf80": {
+    "_id": "d3b76673c12e97f6d5f8cf80",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "MTs-255-20",
+    "_encyclopedia": "85124e4f409be0759ef98003",
+    "_parent": "ce945bf2393105a50005f066",
+    "_items": [
+      {
+        "_id": "ce945bf2393105a50005f066",
+        "_tpl": "85124e4f409be0759ef98003",
+        "upd": {
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "7e9e0c7cef2e51dafecdacc1",
+        "_tpl": "1e69c04fbed542a806cf89a3",
+        "parentId": "ce945bf2393105a50005f066",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "2b6f89ca69628af529894240",
+        "_tpl": "c3e269b1aa2850bbfb0f24a9",
+        "parentId": "ce945bf2393105a50005f066",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "18ecb14f66c352f7265cf432",
+        "_tpl": "a4f92b9476b59e2739ff6eab",
+        "parentId": "2b6f89ca69628af529894240",
+        "slotId": "mod_muzzle"
+      },
+      {
+        "_id": "e41d540c26418b34cbcfa658",
+        "_tpl": "2435f2c6d8cb89121ea80320",
+        "parentId": "ce945bf2393105a50005f066",
+        "slotId": "mod_stock"
+      },
+      {
+        "_id": "87a1ae4cc754a915981de036",
+        "_tpl": "60ed42ba988835bfdfe7057e",
+        "parentId": "ce945bf2393105a50005f066",
+        "slotId": "mod_handguard"
+      }
+    ]
+  }
+}

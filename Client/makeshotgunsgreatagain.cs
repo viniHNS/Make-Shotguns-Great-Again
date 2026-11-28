@@ -12,7 +12,7 @@ using UnityEngine.UI;
 
 namespace makeshotgunsgreatagain
 {
-    [BepInPlugin("com.vinihns.makeshotgunsgreatagain", "makeshotgunsgreatagain", "1.20.0")]
+    [BepInPlugin("com.vinihns.makeshotgunsgreatagain", "makeshotgunsgreatagain", "1.21.0")]
     public class Plugin : BaseUnityPlugin
     {
         public static ManualLogSource LogSource;
@@ -233,6 +233,10 @@ namespace makeshotgunsgreatagain
             new PelletSpreadLogPatch().Enable();
             new KS23MountAlignmentPatch().Enable();
             new MP18SilencedSoundPatch().Enable();
+            new AA12SoundInitPatch().Enable();
+            new AA12SoundSilencedSetterPatch().Enable();
+            new Gen12FaSoundInitPatch().Enable();
+            new Gen12FaSoundSilencedSetterPatch().Enable();
             new ForceMalfunctionPatch().Enable();
             new MultiBarrelFireportsPatch().Enable();
 

@@ -23,6 +23,11 @@
         "shortName": "12/70 00",
         "description": "A 12-gauge 00 buckshot shell by Winchester. The 00 buckshot is a 6-pellet shell, with each pellet being 8.4mm in diameter. The shell is designed for hunting and self-defense."
       },
+      "po": {
+        "name": "12/70 Chumbo Grosso 00 Winchester Super-X",
+        "shortName": "12/70 00",
+        "description": "Cartucho calibre 12 com chumbo grosso 00 da Winchester. O chumbo grosso 00 leva 6 esferas, cada uma com 8,4 mm de diâmetro. O cartucho foi projetado para caça e defesa pessoal."
+      },
       "ru": {
         "name": "12/70 картечь 00 Winchester Super-X",
         "shortName": "12/70 00",

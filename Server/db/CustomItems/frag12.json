@@ -50,6 +50,11 @@
         "shortName": "FRAG-12",
         "description": "An experimental military-grade 12-gauge shell containing a High-Explosive (HE) warhead. Designed for urban warfare to breach barricades and disable light vehicles. Upon impact, the warhead detonates, dealing massive explosive trauma and shredding armor plates. Due to its fin-stabilized flight, it is highly accurate at range. Warning: Firing at point-blank range may result in lethal splash damage to the operator."
       },
+      "po": {
+        "name": "12/70 'FRAG-12'",
+        "shortName": "FRAG-12",
+        "description": "Cartucho experimental de calibre 12, de nível militar, com ogiva de alto poder explosivo (HE). Projetado para combate urbano, abre barricadas e inutiliza veículos leves. No impacto a ogiva detona, causando trauma explosivo massivo e estilhaçando placas de blindagem. Por ter voo estabilizado por aletas, é muito preciso a distância. Aviso: disparar à queima-roupa pode causar dano letal de estilhaços ao operador."
+      },
       "ru": {
         "name": "12/70 \"FRAG-12\"",
         "shortName": "FRAG-12",

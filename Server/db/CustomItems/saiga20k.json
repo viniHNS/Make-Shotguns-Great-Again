@@ -1,0 +1,724 @@
+{
+  "82ecd0686ed651062108094f": {
+    "itemTplToClone": "576165642459773c7a400233",
+    "parentId": "5447b6094bdc2dc3278b4567",
+    "handbookParentId": "5b5f794b86f77409407a7f92",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/weapons/saiga12/weapon_izhmash_saiga12k_10_12g_container.bundle",
+        "rcid": ""
+      },
+      "ammoCaliber": "Caliber20g",
+      "defAmmo": "5a38ebd9c4a282000d722a5b",
+      "defMagType": "417ae1b30e47cd74e1d18792",
+      "Weight": 2.36,
+      "RecoilForceUp": 268,
+      "RecoilForceBack": 473,
+      "Slots": [
+        {
+          "_id": "bb10dd1193d0a706851a7210",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_000",
+          "_parent": "82ecd0686ed651062108094f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5947db3f86f77447880cf76f",
+                  "6113d6c3290d254f5e6b27db",
+                  "57486e672459770abd687134",
+                  "618a5d5852ecee1505530b2a",
+                  "5c82342f2e221644f31c060e",
+                  "576fd4ec2459777f0b518431",
+                  "5c82343a2e221644f31c0611",
+                  "5cf638cbd7f00c06595bc936",
+                  "5a7c74b3e899ef0014332c29",
+                  "591ee00d86f774592f7b841e",
+                  "5d0a29ead7ad1a0026013f27",
+                  "618a75c9a3884f56c957ca1b",
+                  "57acb6222459771ec34b5cb0",
+                  "5c61a40d2e2216001403158d",
+                  "5c90c3622e221601da359851",
+                  "638db77630c4240f9e06f8b6",
+                  "63d114019e35b334d82302f7",
+                  "6544d4187c5457729210d277",
+                  "65f1b1176dbd6c5ba2082eed"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "aeeefda900c3ddfe54d0520f",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "82ecd0686ed651062108094f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "3e21104841819e03db32746c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "6d5ef4330f85d2a48751449f",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "82ecd0686ed651062108094f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "d645fb3c97adcbb3dd45ffa3",
+                  "021759f0cd517f267d343833",
+                  "66af294d51f9f83cf354b4e3",
+                  "5aaf2671768fe4425c219d10",
+                  "59c0ec5b86f77435b128bfca"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "8f6bbdc79fcc8924b1f52704",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "82ecd0686ed651062108094f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5f6341043ada5942720e2dc5",
+                  "6087e663132d4d12c81fd96b",
+                  "5beec8ea0db834001a6f9dbf",
+                  "5649ad3f4bdc2df8348b4585",
+                  "5649ade84bdc2d1b2b8b4587",
+                  "59e62cc886f77440d40b52a1",
+                  "5a0071d486f77404e23a12b2",
+                  "57e3dba62459770f0c32322b",
+                  "5cf54404d7f00c108840b2ef",
+                  "5e2192a498a36665e8337386",
+                  "5b30ac585acfc433000eb79c",
+                  "59e6318286f77444dd62c4cc",
+                  "5cf50850d7f00c056e24104c",
+                  "5cf508bfd7f00c056e24104e",
+                  "5947f92f86f77427344a76b1",
+                  "5947fa2486f77425b47c1a9b",
+                  "5c6bf4aa2e2216001219b0ae",
+                  "5649ae4a4bdc2d1b2b8b4588",
+                  "5998517986f7746017232f7e",
+                  "623c3be0484b5003161840dc",
+                  "628c9ab845c59e5b80768a81",
+                  "628a664bccaab13006640e47",
+                  "63f4da90f31d4a33b87bd054",
+                  "648ae3e356c6310a830fc291",
+                  "651580dc71a4f10aec4b6056"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "020c1abb962f6a98f87fdcba",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_reciever",
+          "_parent": "82ecd0686ed651062108094f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "76a6e4f175665c7136c77ee4"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "5ed12afa966592c8e267fa05",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_rear",
+          "_parent": "82ecd0686ed651062108094f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "fd5dc592f2114785c9546ee4"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "cdfab820734e65fc64cd92f3",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "82ecd0686ed651062108094f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5cf50fc5d7f00c056c53f83c",
+                  "5ac78eaf5acfc4001926317a",
+                  "5beec8b20db834001961942a",
+                  "57616ca52459773c69055192"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "db962bbbc1f0356084334840",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "82ecd0686ed651062108094f",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "417ae1b30e47cd74e1d18792",
+                  "90b332ec286b029da03666a7"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "56750f349cb2f05bf0dacebd",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge",
+          "_parent": "82ecd0686ed651062108094f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6130ca3fd92c473c77020dbd",
+                  "5648ac824bdc2ded0b8b457d"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "ShotgunDispersion": 1,
+      "shotgunDispersion": 1,
+      "Chambers": [
+        {
+          "_id": "3454c5f1d46f3b2ac57294eb",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "82ecd0686ed651062108094f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Saiga-20K 20ga semi-automatic shotgun",
+        "shortName": "Saiga-20K",
+        "description": "A semi-automatic 20 gauge shotgun of the Kalashnikov family made by Izhmash, with a folding stock and a short 430mm barrel. Lighter and softer-shooting than the Saiga-12K. Its receiver is smaller than the Saiga-12 one, so it takes its own dust cover, handguard, rear sight, muzzle devices and 20 gauge magazines; AK pistol grips, stocks and dovetail sights still fit."
+      },
+      "po": {
+        "name": "Escopeta semiautomática Saiga-20K 20ga",
+        "shortName": "Saiga-20K",
+        "description": "Escopeta semiautomática calibre 20 da família Kalashnikov, fabricada pela Izhmash, com coronha rebatível e cano curto de 430 mm. Mais leve e com menos recuo que a Saiga-12K. A caixa é menor que a da Saiga-12, então usa tampa, guarda-mão, alça de mira, bocais e carregadores próprios de calibre 20; punhos, coronhas e miras de trilho lateral de AK continuam servindo."
+      },
+      "ru": {
+        "name": "Самозарядный карабин Сайга-20К",
+        "shortName": "Сайга-20К",
+        "description": "Самозарядный гладкоствольный карабин 20 калибра семейства Калашникова производства «Ижмаш» со складным прикладом и коротким стволом 430мм. Легче Сайги-12К и с меньшей отдачей. Ствольная коробка меньше, чем у Сайги-12, поэтому используются собственные крышка, цевьё, целик, дульные устройства и магазины 20 калибра; пистолетные рукоятки, приклады и прицелы на боковой планке от АК подходят."
+      }
+    },
+    "fleaPriceRoubles": 25200,
+    "handbookPriceRoubles": 12388,
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoSecureFilters": false,
+    "addtoTraders": false
+  },
+  "66af294d51f9f83cf354b4e3": {
+    "itemTplToClone": "576167ab2459773cad038c43",
+    "parentId": "550aa4dd4bdc2dc9348b4569",
+    "handbookParentId": "5b5f72f786f77447ec5d7702",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/muzzle/muzzle_saiga12_izhmash_saiga12_std_12g.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "Saiga-20 thread protector",
+        "shortName": "S-20 thr.",
+        "description": "The factory muzzle thread protector of the Saiga-20K. It does not fit the Saiga-12 thread."
+      },
+      "po": {
+        "name": "Protetor de rosca da Saiga-20",
+        "shortName": "S-20 prot.",
+        "description": "Protetor de rosca de fábrica da boca da Saiga-20K. Não serve na rosca da Saiga-12."
+      },
+      "ru": {
+        "name": "Втулка предохранительная для Сайга-20",
+        "shortName": "С-20 ВП",
+        "description": "Штатная предохранительная втулка дульной резьбы карабина Сайга-20К. К резьбе Сайги-12 не подходит."
+      }
+    },
+    "fleaPriceRoubles": 789,
+    "handbookPriceRoubles": 526,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "e867b6bd689d74c2b172187e": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 5
+          },
+          "barters": [
+            {
+              "count": 553,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "5aaf2671768fe4425c219d10": {
+    "itemTplToClone": "5b363e1b5acfc4771e1c5e80",
+    "parentId": "550aa4dd4bdc2dc9348b4569",
+    "handbookParentId": "5b5f72f786f77447ec5d7702",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/muzzle/muzzle_saiga12_silencerco_salvo_adaper_12g.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "891ff72cc728427d07ceb420",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "5aaf2671768fe4425c219d10",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5b363dd25acfc4001a598fd2"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "SilencerCo Salvo 12 Saiga-20 thread adapter",
+        "shortName": "S-20 thr. adpt.",
+        "description": "A 20 gauge version of the SilencerCo Salvo 12 thread adapter for the Saiga. It fits 20 gauge barrels and muzzle threads only. The SilencerCo Salvo 12 suppressor mounts on it: its bore is wide enough for 20 gauge shot."
+      },
+      "po": {
+        "name": "Adaptador de rosca SilencerCo Salvo 12 para Saiga-20",
+        "shortName": "S-20 adapt.",
+        "description": "Versão calibre 20 do adaptador de rosca SilencerCo Salvo 12 para a Saiga. Serve só em canos e roscas de calibre 20. Nele vai o supressor SilencerCo Salvo 12, cujo furo é largo o bastante para a carga de calibre 20."
+      },
+      "ru": {
+        "name": "Адаптер модератора SilencerCo \"Salvo 12\" для Сайга-20",
+        "shortName": "С-20 адапт.",
+        "description": "Вариант резьбового адаптера SilencerCo «Salvo 12» для Сайги под 20 калибр. Подходит только к стволам и резьбе 20 калибра. На него ставится глушитель SilencerCo «Salvo 12», канал которого достаточно широк для дроби 20 калибра."
+      }
+    },
+    "fleaPriceRoubles": 5414,
+    "handbookPriceRoubles": 600,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "c419ef315225c23eab75c29e": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 600,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "76a6e4f175665c7136c77ee4": {
+    "itemTplToClone": "57616c112459773cce774d66",
+    "parentId": "55818a304bdc2db5418b457d",
+    "handbookParentId": "5b5f764186f77447ec5d7714",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/recievers/reciever_saiga12_izhmash_saiga12k_10_std.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "Saiga-20 dust cover",
+        "shortName": "S-20 DC",
+        "description": "The factory receiver dust cover of the Saiga-20K. The Saiga-20 receiver is narrower than the Saiga-12 one, so the covers do not swap."
+      },
+      "po": {
+        "name": "Tampa da caixa da Saiga-20",
+        "shortName": "S-20 tampa",
+        "description": "Tampa de fábrica da caixa da Saiga-20K. A caixa da Saiga-20 é mais estreita que a da Saiga-12, então as tampas não se trocam."
+      },
+      "ru": {
+        "name": "Крышка ствольной коробки для Сайга-20",
+        "shortName": "С-20 КСК",
+        "description": "Штатная крышка ствольной коробки карабина Сайга-20К. Коробка Сайги-20 уже, чем у Сайги-12, поэтому крышки не взаимозаменяемы."
+      }
+    },
+    "fleaPriceRoubles": 1344,
+    "handbookPriceRoubles": 896,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "ac73fea35ca71ffbd3b8364c": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 941,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "3e21104841819e03db32746c": {
+    "itemTplToClone": "576169e62459773c69055191",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/handguards/handguard_saiga12_izhmash_saiga12k_10_std.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "Saiga-20 polymer handguard",
+        "shortName": "Saiga-20",
+        "description": "The factory polymer handguard of the Saiga-20K. It does not fit the Saiga-12."
+      },
+      "po": {
+        "name": "Guarda-mão de polímero da Saiga-20",
+        "shortName": "Saiga-20",
+        "description": "Guarda-mão de polímero de fábrica da Saiga-20K. Não serve na Saiga-12."
+      },
+      "ru": {
+        "name": "Цевье полимерное для Сайга-20",
+        "shortName": "Сайга-20",
+        "description": "Штатное полимерное цевьё карабина Сайга-20К. К Сайге-12 не подходит."
+      }
+    },
+    "fleaPriceRoubles": 1572,
+    "handbookPriceRoubles": 1048,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "6f116b51112103fab652c20d": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 1100,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "fd5dc592f2114785c9546ee4": {
+    "itemTplToClone": "57a9b9ce2459770ee926038d",
+    "parentId": "55818ac54bdc2d5b648b456e",
+    "handbookParentId": "5b5f746686f77447ec5d7708",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/sights rear/sight_rear_saiga_izhmash_saiga_fixed.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "Saiga-20 rear sight",
+        "shortName": "S-20 RS",
+        "description": "The factory rear sight of the Saiga-20K."
+      },
+      "po": {
+        "name": "Alça de mira da Saiga-20",
+        "shortName": "S-20 alça",
+        "description": "Alça de mira de fábrica da Saiga-20K."
+      },
+      "ru": {
+        "name": "Целик для Сайга-20",
+        "shortName": "С-20 цел.",
+        "description": "Штатный целик карабина Сайга-20К."
+      }
+    },
+    "fleaPriceRoubles": 450,
+    "handbookPriceRoubles": 300,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "9de339f7fd8ef620b81fce4f": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 315,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "417ae1b30e47cd74e1d18792": {
+    "itemTplToClone": "57616a9e2459773c7a400234",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/magazines/mag_saiga12_izhmash_sb5_12x76_5.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "d407d954fa2098386a73a95a",
+          "_max_count": 5,
+          "_name": "cartridges",
+          "_parent": "417ae1b30e47cd74e1d18792",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Saiga-20 20ga 5-round magazine",
+        "shortName": "S-20 x5",
+        "description": "The factory 5-round 20 gauge box magazine of the Saiga-20K."
+      },
+      "po": {
+        "name": "Carregador de 5 munições 20ga da Saiga-20",
+        "shortName": "S-20 x5",
+        "description": "Carregador de fábrica de 5 munições calibre 20 da Saiga-20K."
+      },
+      "ru": {
+        "name": "Магазин на 5 патронов 20к для Сайга-20",
+        "shortName": "С-20 x5",
+        "description": "Штатный коробчатый магазин на 5 патронов 20 калибра для карабина Сайга-20К."
+      }
+    },
+    "fleaPriceRoubles": 1500,
+    "handbookPriceRoubles": 1270,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "07f5d9fa4d2685a7062f353b": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 10
+          },
+          "barters": [
+            {
+              "count": 1334,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "90b332ec286b029da03666a7": {
+    "itemTplToClone": "5a966f51a2750c00156aacf6",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/magazines/mag_saiga12_pro_mag_sai_02_12x76_10.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "a82680152e72adfdb9834779",
+          "_max_count": 8,
+          "_name": "cartridges",
+          "_parent": "90b332ec286b029da03666a7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Saiga-20 20ga 8-round magazine",
+        "shortName": "S-20 x8",
+        "description": "The factory 8-round 20 gauge box magazine of the Saiga-20K."
+      },
+      "po": {
+        "name": "Carregador de 8 munições 20ga da Saiga-20",
+        "shortName": "S-20 x8",
+        "description": "Carregador de fábrica de 8 munições calibre 20 da Saiga-20K."
+      },
+      "ru": {
+        "name": "Магазин на 8 патронов 20к для Сайга-20",
+        "shortName": "С-20 x8",
+        "description": "Штатный коробчатый магазин на 8 патронов 20 калибра для карабина Сайга-20К."
+      }
+    },
+    "fleaPriceRoubles": 8811,
+    "handbookPriceRoubles": 2775,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "3bc7342a7c05ece2dc1a0856": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 10
+          },
+          "barters": [
+            {
+              "count": 2914,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

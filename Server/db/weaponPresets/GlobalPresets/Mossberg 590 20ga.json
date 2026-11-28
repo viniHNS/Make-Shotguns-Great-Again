@@ -1,0 +1,57 @@
+{
+  "23cbc53d32afcfd7f3ba6f65": {
+    "_id": "23cbc53d32afcfd7f3ba6f65",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Mossberg 590 20ga",
+    "_encyclopedia": "54899a3ca38b6579d143b2ba",
+    "_parent": "9f8df6c92b90a735505e11b6",
+    "_items": [
+      {
+        "_id": "9f8df6c92b90a735505e11b6",
+        "_tpl": "54899a3ca38b6579d143b2ba",
+        "upd": {
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "bf3a2c9ae88745b6ce57e758",
+        "_tpl": "baa265ed81003f37b9f0e011",
+        "parentId": "9f8df6c92b90a735505e11b6",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "7ae7a0a53c0c318cbdaa789c",
+        "_tpl": "5e8708d4ae379e67d22e0102",
+        "parentId": "bf3a2c9ae88745b6ce57e758",
+        "slotId": "mod_sight_front"
+      },
+      {
+        "_id": "abce01d993c7be3f2cca2069",
+        "_tpl": "4807c99974ce5bc96d765b45",
+        "parentId": "9f8df6c92b90a735505e11b6",
+        "slotId": "mod_handguard"
+      },
+      {
+        "_id": "55341273b2e68139311d2d3a",
+        "_tpl": "e9eff41ec145122c612700a0",
+        "parentId": "9f8df6c92b90a735505e11b6",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "03ed2a90765bcdcb8119b9f0",
+        "_tpl": "3df651a7fa9f25ab307391a3",
+        "parentId": "9f8df6c92b90a735505e11b6",
+        "slotId": "mod_stock"
+      },
+      {
+        "_id": "2091a7a15e25df909be4b869",
+        "_tpl": "5e87114fe2db31558c75a120",
+        "parentId": "9f8df6c92b90a735505e11b6",
+        "slotId": "mod_mount"
+      }
+    ]
+  }
+}

@@ -1,5 +1,12 @@
 {
   "enableBotsUseFrag12": true,
   "enableBotsUseDragonBreath": true,
-  "enableDebugLogs": false
+  "enableDebugLogs": false,
+  "aa12MuzzleDevices": true,
+  "ammoStackSizes": {
+    "12ga": 20,
+    ".410": 20,
+    ".700 Nitro": 10,
+    "5.45x39": 60
+  }
 }

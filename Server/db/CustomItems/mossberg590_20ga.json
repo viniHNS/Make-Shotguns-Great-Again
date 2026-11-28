@@ -1,0 +1,415 @@
+{
+  "54899a3ca38b6579d143b2ba": {
+    "itemTplToClone": "5e870397991fd70db46995c8",
+    "parentId": "5447b6094bdc2dc3278b4567",
+    "handbookParentId": "5b5f794b86f77409407a7f92",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/weapons/m590/weapon_mossberg_590a1_12g_container.bundle",
+        "rcid": ""
+      },
+      "ammoCaliber": "Caliber20g",
+      "defAmmo": "5a38ebd9c4a282000d722a5b",
+      "defMagType": "e9eff41ec145122c612700a0",
+      "Weight": 0.99,
+      "RecoilForceUp": 379,
+      "RecoilForceBack": 445,
+      "Slots": [
+        {
+          "_id": "525d311bfb700fc3a90db608",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "54899a3ca38b6579d143b2ba",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "baa265ed81003f37b9f0e011"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "ab9722c1778a2890c762a4c2",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "54899a3ca38b6579d143b2ba",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "4807c99974ce5bc96d765b45"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "95d877362f794cad261ce860",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "54899a3ca38b6579d143b2ba",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": 0,
+                "Filter": [
+                  "e9eff41ec145122c612700a0"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": true
+        },
+        {
+          "_id": "dfc156d531f731ea74a0bd9d",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "54899a3ca38b6579d143b2ba",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "3df651a7fa9f25ab307391a3"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "ca3cb5b6126a973806840cfd",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount",
+          "_parent": "54899a3ca38b6579d143b2ba",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5e87114fe2db31558c75a120"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "Chambers": [
+        {
+          "_id": "91899a63ade482c29a06ffe0",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "54899a3ca38b6579d143b2ba",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Mossberg 590 20ga pump-action shotgun",
+        "shortName": "590 20ga",
+        "description": "The 20 gauge version of the Mossberg 590 pump-action shotgun, with a 20 inch barrel, Ghost Ring sights and an 8-shell magazine tube. The 20 gauge receiver is smaller than the 12 gauge one, so the 590A1 stocks and forends do not fit: it uses its own 20 gauge parts."
+      },
+      "po": {
+        "name": "Escopeta de ação por bombeamento Mossberg 590 20ga",
+        "shortName": "590 20ga",
+        "description": "Versão calibre 20 da escopeta de ação por bombeamento Mossberg 590, com cano de 20 polegadas, miras Ghost Ring e tubo de 8 munições. A caixa de calibre 20 é menor que a de calibre 12, então as coronhas e telhas da 590A1 não servem: ela usa peças próprias de calibre 20."
+      },
+      "ru": {
+        "name": "Помповое ружье Mossberg 590 20к",
+        "shortName": "590 20к",
+        "description": "Вариант помпового ружья Mossberg 590 под 20 калибр со стволом 20 дюймов, прицельными приспособлениями Ghost Ring и подствольным магазином на 8 патронов. Ствольная коробка 20 калибра меньше, чем у 12-калиберной версии, поэтому приклады и цевья от 590A1 не подходят: используются собственные детали 20 калибра."
+      }
+    },
+    "fleaPriceRoubles": 22767,
+    "handbookPriceRoubles": 10802,
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoSecureFilters": false,
+    "addtoTraders": false
+  },
+  "baa265ed81003f37b9f0e011": {
+    "itemTplToClone": "5e87071478f43e51ca2de5e1",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/barrels/barrel_590_590a1_std_508mm_12g.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.72,
+      "Slots": [
+        {
+          "_id": "ee92b5f0aa2b410c150e19e0",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_front",
+          "_parent": "baa265ed81003f37b9f0e011",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5e8708d4ae379e67d22e0102"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Mossberg 590 20ga 20 inch barrel",
+        "shortName": "590-20 20\"",
+        "description": "A 20 inch (508mm) 20 gauge barrel for the Mossberg 590 20ga. Made for the 20 gauge version only: it does not fit 12 gauge weapons."
+      },
+      "po": {
+        "name": "Cano de 20 polegadas 20ga da Mossberg 590",
+        "shortName": "590-20 20\"",
+        "description": "Cano de 20 polegadas (508 mm) calibre 20 para a Mossberg 590 20ga. Feito só para a versão calibre 20: não serve nas armas de calibre 12."
+      },
+      "ru": {
+        "name": "Ствол 508мм для Mossberg 590 20к",
+        "shortName": "590-20 508мм",
+        "description": "Ствол 20 дюймов (508мм) 20 калибра для ружья Mossberg 590 20к. Подходит только к версии 20 калибра, к 12-калиберному оружию не подходит."
+      }
+    },
+    "fleaPriceRoubles": 11025,
+    "handbookPriceRoubles": 7350,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5935c25fb3acc3127c3d8cd9": {
+        "f2dc5619893b31ff1e5ef472": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 61,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "3df651a7fa9f25ab307391a3": {
+    "itemTplToClone": "5e87116b81c4ed43e83cefdd",
+    "parentId": "55818a594bdc2db9688b456a",
+    "handbookParentId": "5b5f757486f774093e6cb507",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/stocks/stock_590_mossberg_590a1_std.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "Mossberg 590 20ga polymer stock",
+        "shortName": "590-20",
+        "description": "The factory polymer stock of the Mossberg 590 20ga. Made for the smaller 20 gauge receiver, it does not fit the 12 gauge version."
+      },
+      "po": {
+        "name": "Coronha de polímero da Mossberg 590 20ga",
+        "shortName": "590-20",
+        "description": "Coronha de polímero de fábrica da Mossberg 590 20ga. Feita para a caixa menor de calibre 20, não serve na versão de calibre 12."
+      },
+      "ru": {
+        "name": "Приклад полимерный для Mossberg 590 20к",
+        "shortName": "590-20",
+        "description": "Штатный полимерный приклад ружья Mossberg 590 20к. Сделан под уменьшенную ствольную коробку 20 калибра и к 12-калиберной версии не подходит."
+      }
+    },
+    "fleaPriceRoubles": 3750,
+    "handbookPriceRoubles": 1125,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5935c25fb3acc3127c3d8cd9": {
+        "879fed6a2f401f4d49fdd4cd": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 9,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "4807c99974ce5bc96d765b45": {
+    "itemTplToClone": "5e87076ce2db31558c75a11d",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/handguards/handguard_590_mossberg_590a1_std.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "Mossberg 590 20ga SpeedFeed short handguard",
+        "shortName": "590-20 SFeed",
+        "description": "The factory SpeedFeed short pump forend of the Mossberg 590 20ga. Made for the smaller 20 gauge receiver, it does not fit the 12 gauge version."
+      },
+      "po": {
+        "name": "Telha SpeedFeed curta da Mossberg 590 20ga",
+        "shortName": "590-20 SFeed",
+        "description": "Telha SpeedFeed curta de fábrica da Mossberg 590 20ga. Feita para a caixa menor de calibre 20, não serve na versão de calibre 12."
+      },
+      "ru": {
+        "name": "Цевье SpeedFeed для Mossberg 590 20к",
+        "shortName": "590-20 SFeed",
+        "description": "Штатное цевьё SpeedFeed ружья Mossberg 590 20к. Сделано под уменьшенную ствольную коробку 20 калибра и к 12-калиберной версии не подходит."
+      }
+    },
+    "fleaPriceRoubles": 708,
+    "handbookPriceRoubles": 1052,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5935c25fb3acc3127c3d8cd9": {
+        "a5088c4b0c88a42931a2cac4": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 9,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "e9eff41ec145122c612700a0": {
+    "itemTplToClone": "5e87080c81c4ed43e83cefda",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/magazines/mag_590_mossberg_magazie_cap_12g_8.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "9d66ec5de89271e63552759d",
+          "_max_count": 8,
+          "_name": "cartridges",
+          "_parent": "e9eff41ec145122c612700a0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a38ebd9c4a282000d722a5b",
+                  "5d6e695fa4b936359b35d852",
+                  "5d6e69b9a4b9361bc8618958",
+                  "5d6e69c7a4b9360b6c0d54e4",
+                  "5d6e6a5fa4b93614ec501745",
+                  "5d6e6a53a4b9361bd473feec",
+                  "5d6e6a42a4b9364f07165f52",
+                  "5d6e6a05a4b93618084f58d0",
+                  "6601380580e77cfd080e3418",
+                  "660137d8481cc6907a0c5cda",
+                  "660137ef76c1b56143052be8"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Mossberg 590 20ga 8-shell magazine cap",
+        "shortName": "590-20x8",
+        "description": "An 8-shell 20 gauge magazine tube for the Mossberg 590 20ga."
+      },
+      "po": {
+        "name": "Tampa de carregador de 8 munições 20ga da Mossberg 590",
+        "shortName": "590-20x8",
+        "description": "Tubo de carregador de 8 munições calibre 20 para a Mossberg 590 20ga."
+      },
+      "ru": {
+        "name": "Затычка магазина на 8 патронов 20к для Mossberg 590",
+        "shortName": "590-20x8",
+        "description": "Подствольный магазин на 8 патронов 20 калибра для ружья Mossberg 590 20к."
+      }
+    },
+    "fleaPriceRoubles": 1688,
+    "handbookPriceRoubles": 1125,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5935c25fb3acc3127c3d8cd9": {
+        "a538d81422c887630ee9798d": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 9,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

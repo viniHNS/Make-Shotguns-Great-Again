@@ -7,7 +7,7 @@
     <Nullable>disable</Nullable>
     <Authors>viniHNS</Authors>
     <Copyright>© ViniHNS</Copyright>
-    <AssemblyVersion>1.20.0</AssemblyVersion>
+    <AssemblyVersion>1.21.0</AssemblyVersion>
     <FileVersion>$(AssemblyVersion)</FileVersion>
     <Configurations>Debug;Release</Configurations>
     <Version>$(AssemblyVersion)</Version>
@@ -66,6 +66,9 @@
       <SpecificVersion>False</SpecificVersion>
       <HintPath>$(SptGameDir)\EscapeFromTarkov_Data\Managed\UnityEngine.AssetBundleModule.dll</HintPath>
     </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>$(SptGameDir)\EscapeFromTarkov_Data\Managed\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
     <Reference Include="UnityEngine.CoreModule">
       <HintPath>$(SptGameDir)\EscapeFromTarkov_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
     </Reference>
@@ -91,5 +94,9 @@
 
   <Target Name="PostBuild" AfterTargets="PostBuildEvent">
     <Exec Command="copy &quot;$(TargetPath)&quot; &quot;$(SptGameDir)\BepInEx\plugins\$(TargetFileName)&quot;" />
+    <!-- Sound banks loaded by the plugin itself (AA-12, GEN-12 FA), next to the DLL in a folder of the mod's name. -->
+    <MakeDir Directories="$(SptGameDir)\BepInEx\plugins\$(AssemblyName)" />
+    <Copy SourceFiles="$(ProjectDir)Assets\aa12_sounds.bundle" DestinationFolder="$(SptGameDir)\BepInEx\plugins\$(AssemblyName)" />
+    <Copy SourceFiles="$(ProjectDir)Assets\gen12fa_sounds.bundle" DestinationFolder="$(SptGameDir)\BepInEx\plugins\$(AssemblyName)" />
   </Target>
 </Project>

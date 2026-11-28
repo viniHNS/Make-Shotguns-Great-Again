@@ -1,0 +1,59 @@
+{
+  "fdeddcaa4bd7155f92b5dfa4": {
+    "_id": "fdeddcaa4bd7155f92b5dfa4",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Saiga-20K",
+    "_encyclopedia": "82ecd0686ed651062108094f",
+    "_parent": "71723d0665737df7c40fd485",
+    "_items": [
+      {
+        "_id": "71723d0665737df7c40fd485",
+        "_tpl": "82ecd0686ed651062108094f",
+        "upd": {}
+      },
+      {
+        "_id": "d830df15b07258bd42b0f8cb",
+        "_tpl": "3e21104841819e03db32746c",
+        "parentId": "71723d0665737df7c40fd485",
+        "slotId": "mod_handguard"
+      },
+      {
+        "_id": "07261c6e96776e56e1b6210f",
+        "_tpl": "66af294d51f9f83cf354b4e3",
+        "parentId": "71723d0665737df7c40fd485",
+        "slotId": "mod_muzzle"
+      },
+      {
+        "_id": "6cdd04e17099893a722c3916",
+        "_tpl": "5649ade84bdc2d1b2b8b4587",
+        "parentId": "71723d0665737df7c40fd485",
+        "slotId": "mod_pistol_grip"
+      },
+      {
+        "_id": "54420ef142c43cfdd487c251",
+        "_tpl": "76a6e4f175665c7136c77ee4",
+        "parentId": "71723d0665737df7c40fd485",
+        "slotId": "mod_reciever"
+      },
+      {
+        "_id": "3320cdf218d1eb868c7ee142",
+        "_tpl": "fd5dc592f2114785c9546ee4",
+        "parentId": "71723d0665737df7c40fd485",
+        "slotId": "mod_sight_rear"
+      },
+      {
+        "_id": "1205e2224270900c4ce9caa9",
+        "_tpl": "57616ca52459773c69055192",
+        "parentId": "71723d0665737df7c40fd485",
+        "slotId": "mod_stock"
+      },
+      {
+        "_id": "a3ae8fa2e375c8a7db0ccaeb",
+        "_tpl": "417ae1b30e47cd74e1d18792",
+        "parentId": "71723d0665737df7c40fd485",
+        "slotId": "mod_magazine"
+      }
+    ]
+  }
+}

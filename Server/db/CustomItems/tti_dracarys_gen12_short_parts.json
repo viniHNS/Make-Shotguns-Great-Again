@@ -1,0 +1,1103 @@
+{
+  "92d8f9f79de51f76d21969af": {
+    "itemTplToClone": "66ffac601f7492c901027bbb",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "barrel_dracarys_gen12_178mm_12g.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Weight": 0.7,
+      "Ergonomics": -3,
+      "Width": 2,
+      "ExtraSizeLeft": 1,
+      "Recoil": -2,
+      "CenterOfImpact": 0.68,
+      "Velocity": 1.08,
+      "ShotgunDispersion": 1.64,
+      "HeatFactor": 1.015,
+      "CoolFactor": 0.998,
+      "DurabilityBurnModificator": 0.93,
+      "DeviationMax": 9,
+      "DeviationCurve": 3,
+      "ConflictingItems": [
+        "55f84c3c4bdc2d5f408b4576",
+        "588b56d02459771481110ae2",
+        "5a329052c4a28200741e22d3",
+        "5ae30db85acfc408fb139a05",
+        "5b2cfa535acfc432ff4db7a0",
+        "5c0e2f5cd174af02a012cfc9",
+        "5c6d5d8b2e221644fc630b39",
+        "5c78f2492e221600114c9f04",
+        "5c78f2612e221600114c9f0d",
+        "5c78f26f2e221601da3581d1",
+        "5c78f2792e221600106f4683",
+        "5c9a25172e2216000f20314e",
+        "5c9a26332e2216001219ea70",
+        "5d00e0cbd7ad1a6c6566a42d",
+        "5d00f63bd7ad1a59283b1c1e",
+        "5d122e7bd7ad1a07102d6d7f",
+        "5d123102d7ad1a004e475fe5",
+        "5d4405f0a4b9361e6a4e6bd9",
+        "5df916dfbb49d91fb446d6b9",
+        "5f6336bbda967c74a42e9932",
+        "6034e3cb0ddce744014cb870",
+        "6034e3d953a60014f970617b",
+        "6034e3e20ddce744014cb878",
+        "6065880c132d4d12c81fd8da",
+        "6065881d1246154cad35d637",
+        "6087e0336d0bd7580617bb7a",
+        "6374b8ea6e2a1f031b8edb6f",
+        "63888bbd28e5cc32cc09d2b6",
+        "647de824196bf69818044c93",
+        "9bcbdc63c5362c0992b3609e",
+        "a5891b6421140c63068c27e9"
+      ],
+      "Slots": [
+        {
+          "_id": "aadade8023ecf043e5832fe5",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "92d8f9f79de51f76d21969af",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "d3ae7dd7cb8a4ef4cf189925",
+                  "58272d7f2459774f6311ddfd",
+                  "59fb137a86f7740adb646af1",
+                  "576167ab2459773cad038c43",
+                  "5b363e1b5acfc4771e1c5e80",
+                  "59c0ec5b86f77435b128bfca"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Dracarys GEN-12 12ga 178mm barrel",
+        "shortName": "GEN-12 178mm",
+        "description": "A 178mm (7\") barrel for the Dracarys GEN-12, threaded for Saiga-12 pattern muzzle devices. Shorter and handier than the 10.5\" barrel, at the cost of velocity and a wider pattern. Only fits handguards that leave the muzzle threads uncovered."
+      },
+      "po": {
+        "name": "Cano 178mm para Dracarys GEN-12 12ga",
+        "shortName": "GEN-12 178mm",
+        "description": "Cano de 178 mm (7\") para a Dracarys GEN-12, com rosca para bocais do padrão Saiga-12. Mais curto e manejável que o de 10,5\", com menos velocidade e um padrão mais aberto. Só aceita guarda-mãos que deixem a rosca da boca descoberta."
+      },
+      "ru": {
+        "name": "Ствол 178мм для Dracarys GEN-12 12к",
+        "shortName": "GEN-12 178мм",
+        "description": "Ствол 178мм (7\") для Dracarys GEN-12 с резьбой под дульные устройства стандарта Сайга-12. Короче и удобнее ствола 10,5\", но с меньшей начальной скоростью и более широкой осыпью. Устанавливается только с цевьём, не закрывающим резьбу на дульном срезе."
+      }
+    },
+    "fleaPriceRoubles": 22500,
+    "handbookPriceRoubles": 18000,
+    "addtoTraders": true,
+    "traders": {
+      "5935c25fb3acc3127c3d8cd9": {
+        "d210a6a346443c07ba750bce": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 165,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "880271055d4dc2c3c0f0f34b": {
+    "itemTplToClone": "66ffac601f7492c901027bbb",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "barrel_dracarys_gen12_114mm_12g.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Weight": 0.58,
+      "Ergonomics": -1,
+      "Width": 1,
+      "ExtraSizeLeft": 1,
+      "Recoil": -1,
+      "CenterOfImpact": 0.7,
+      "Velocity": 0.02,
+      "ShotgunDispersion": 1.71,
+      "HeatFactor": 1.039,
+      "CoolFactor": 1.012,
+      "DurabilityBurnModificator": 0.88,
+      "DeviationMax": 9,
+      "DeviationCurve": 3,
+      "ConflictingItems": [
+        "55f84c3c4bdc2d5f408b4576",
+        "588b56d02459771481110ae2",
+        "5a329052c4a28200741e22d3",
+        "5ae30db85acfc408fb139a05",
+        "5b2cfa535acfc432ff4db7a0",
+        "5c0e2f5cd174af02a012cfc9",
+        "5c354bba6b26ac23c62096a7",
+        "5c6d5d8b2e221644fc630b39",
+        "5c78f2492e221600114c9f04",
+        "5c78f2612e221600114c9f0d",
+        "5c78f26f2e221601da3581d1",
+        "5c78f2792e221600106f4683",
+        "5c9a25172e2216000f20314e",
+        "5c9a26332e2216001219ea70",
+        "5d00e0cbd7ad1a6c6566a42d",
+        "5d00f63bd7ad1a59283b1c1e",
+        "5d122e7bd7ad1a07102d6d7f",
+        "5d123102d7ad1a004e475fe5",
+        "5d4405f0a4b9361e6a4e6bd9",
+        "5df916dfbb49d91fb446d6b9",
+        "5f6336bbda967c74a42e9932",
+        "6034e3cb0ddce744014cb870",
+        "6034e3d953a60014f970617b",
+        "6034e3e20ddce744014cb878",
+        "6065880c132d4d12c81fd8da",
+        "6065881d1246154cad35d637",
+        "6087e0336d0bd7580617bb7a",
+        "6374b8ea6e2a1f031b8edb6f",
+        "63888bbd28e5cc32cc09d2b6",
+        "647de824196bf69818044c93",
+        "9bcbdc63c5362c0992b3609e",
+        "a5891b6421140c63068c27e9",
+        "ad23abdbdea254f0e4ecde32",
+        "db66562b032f565e0a9c3687"
+      ],
+      "Slots": [
+        {
+          "_id": "6d1bd5efbe77239b2f63b8e7",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "880271055d4dc2c3c0f0f34b",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "d3ae7dd7cb8a4ef4cf189925",
+                  "58272d7f2459774f6311ddfd",
+                  "59fb137a86f7740adb646af1",
+                  "576167ab2459773cad038c43",
+                  "5b363e1b5acfc4771e1c5e80",
+                  "59c0ec5b86f77435b128bfca"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Dracarys GEN-12 12ga 114mm barrel",
+        "shortName": "GEN-12 114mm",
+        "description": "A 114mm (4.5\") barrel for the Dracarys GEN-12, threaded for Saiga-12 pattern muzzle devices. Shorter and handier than the 10.5\" barrel, at the cost of velocity and a wider pattern. Only fits handguards that leave the muzzle threads uncovered."
+      },
+      "po": {
+        "name": "Cano 114mm para Dracarys GEN-12 12ga",
+        "shortName": "GEN-12 114mm",
+        "description": "Cano de 114 mm (4,5\") para a Dracarys GEN-12, com rosca para bocais do padrão Saiga-12. Mais curto e manejável que o de 10,5\", com menos velocidade e um padrão mais aberto. Só aceita guarda-mãos que deixem a rosca da boca descoberta."
+      },
+      "ru": {
+        "name": "Ствол 114мм для Dracarys GEN-12 12к",
+        "shortName": "GEN-12 114мм",
+        "description": "Ствол 114мм (4,5\") для Dracarys GEN-12 с резьбой под дульные устройства стандарта Сайга-12. Короче и удобнее ствола 10,5\", но с меньшей начальной скоростью и более широкой осыпью. Устанавливается только с цевьём, не закрывающим резьбу на дульном срезе."
+      }
+    },
+    "fleaPriceRoubles": 20625,
+    "handbookPriceRoubles": 16500,
+    "addtoTraders": true,
+    "traders": {
+      "5935c25fb3acc3127c3d8cd9": {
+        "f04c13f83b75be71d737b4d2": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 150,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "db66562b032f565e0a9c3687": {
+    "itemTplToClone": "5ea16ada09aa976f2e7a51be",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "handguard_dracarys_gen12_mlok6_grey.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Weight": 0.22,
+      "Ergonomics": 4,
+      "Width": 2,
+      "ExtraSizeLeft": 1,
+      "Recoil": -1,
+      "ConflictingItems": [],
+      "Slots": [
+        {
+          "_id": "8d7ec91a04c9d5b3d422be06",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_000",
+          "_parent": "db66562b032f565e0a9c3687",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5b7be47f5acfc400170e2dd2",
+                  "6269220d70b6c02e665f2635",
+                  "6269545d0e57f218e4548ca2",
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "d33297e01d0ec286e2bad009",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_001",
+          "_parent": "db66562b032f565e0a9c3687",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5b7be47f5acfc400170e2dd2",
+                  "6269220d70b6c02e665f2635",
+                  "6269545d0e57f218e4548ca2",
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "5737e9455a99478780b3c850",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_front",
+          "_parent": "db66562b032f565e0a9c3687",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5ba26b01d4351e0085325a51",
+                  "5dfa3d950dee1b22f862eae0",
+                  "5c17804b2e2216152006c02f",
+                  "5fb6567747ce63734e3fa1dc",
+                  "5bc09a30d4351e00367fb7c8",
+                  "5c18b90d2e2216152142466b",
+                  "5fc0fa362770a0045c59c677",
+                  "5894a73486f77426d259076c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "63062d539c6a98865e280f80",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_foregrip",
+          "_parent": "db66562b032f565e0a9c3687",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5b7be4895acfc400170e2dd5",
+                  "57cffb66245977632f391a99",
+                  "57cffcd624597763133760c5",
+                  "57cffcdd24597763f5110006",
+                  "57cffce524597763b31685d8",
+                  "651a8bf3a8520e48047bf708",
+                  "651a8e529829226ceb67c319",
+                  "665d5d9e338229cfd6078da1",
+                  "665edce564fb556f940ab32a"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "TTI Dracarys GEN-12 6\" M-LOK handguard (JW4 Grey)",
+        "shortName": "GEN-12 6\" Grey",
+        "description": "A 6\" M-LOK handguard for the Dracarys GEN-12 in JW4 Grey, with a full-length top rail and M-LOK slots on both sides and the bottom. Made for the 7\" barrel; also fits the longer barrels."
+      },
+      "po": {
+        "name": "Guarda-mão TTI Dracarys GEN-12 6\" M-LOK (Cinza JW4)",
+        "shortName": "GEN-12 6\" Cinza",
+        "description": "Guarda-mão M-LOK de 6\" para a Dracarys GEN-12 na cor cinza JW4, com trilho superior inteiro e rasgos M-LOK nas laterais e embaixo. Feito para o cano de 7\"; também serve nos canos mais longos."
+      },
+      "ru": {
+        "name": "Цевье для TTI Dracarys GEN-12 6\" M-LOK (JW4 Grey)",
+        "shortName": "GEN-12 6\" Grey",
+        "description": "Цевьё M-LOK 6\" для Dracarys GEN-12 в цвете JW4 Grey, со сплошной верхней планкой и слотами M-LOK по бокам и снизу. Рассчитано на ствол 7\", подходит и к более длинным стволам."
+      }
+    },
+    "fleaPriceRoubles": 12500,
+    "handbookPriceRoubles": 10000,
+    "addtoTraders": true,
+    "traders": {
+      "5935c25fb3acc3127c3d8cd9": {
+        "417117b00cf0e8fd949bb3ec": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 90,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "5c354bba6b26ac23c62096a7": {
+    "itemTplToClone": "5ea16ada09aa976f2e7a51be",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "handguard_dracarys_gen12_mlok6_black.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Weight": 0.22,
+      "Ergonomics": 4,
+      "Width": 2,
+      "ExtraSizeLeft": 1,
+      "Recoil": -1,
+      "ConflictingItems": [],
+      "Slots": [
+        {
+          "_id": "43881e9e1d46e29cb0e68f84",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_000",
+          "_parent": "5c354bba6b26ac23c62096a7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5b7be47f5acfc400170e2dd2",
+                  "6269220d70b6c02e665f2635",
+                  "6269545d0e57f218e4548ca2",
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "33cb077ffaa41cdf2cdf6df2",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_001",
+          "_parent": "5c354bba6b26ac23c62096a7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5b7be47f5acfc400170e2dd2",
+                  "6269220d70b6c02e665f2635",
+                  "6269545d0e57f218e4548ca2",
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "b5993214a9b2a487a74e16c1",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_front",
+          "_parent": "5c354bba6b26ac23c62096a7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5ba26b01d4351e0085325a51",
+                  "5dfa3d950dee1b22f862eae0",
+                  "5c17804b2e2216152006c02f",
+                  "5fb6567747ce63734e3fa1dc",
+                  "5bc09a30d4351e00367fb7c8",
+                  "5c18b90d2e2216152142466b",
+                  "5fc0fa362770a0045c59c677",
+                  "5894a73486f77426d259076c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "501b8f6b030f6209304c060e",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_foregrip",
+          "_parent": "5c354bba6b26ac23c62096a7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5b7be4895acfc400170e2dd5",
+                  "57cffb66245977632f391a99",
+                  "57cffcd624597763133760c5",
+                  "57cffcdd24597763f5110006",
+                  "57cffce524597763b31685d8",
+                  "651a8bf3a8520e48047bf708",
+                  "651a8e529829226ceb67c319",
+                  "665d5d9e338229cfd6078da1",
+                  "665edce564fb556f940ab32a"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "TTI Dracarys GEN-12 6\" M-LOK handguard (Black)",
+        "shortName": "GEN-12 6\" Black",
+        "description": "A 6\" M-LOK handguard for the Dracarys GEN-12 in Black, with a full-length top rail and M-LOK slots on both sides and the bottom. Made for the 7\" barrel; also fits the longer barrels."
+      },
+      "po": {
+        "name": "Guarda-mão TTI Dracarys GEN-12 6\" M-LOK (Preta)",
+        "shortName": "GEN-12 6\" Preta",
+        "description": "Guarda-mão M-LOK de 6\" para a Dracarys GEN-12 na cor preta, com trilho superior inteiro e rasgos M-LOK nas laterais e embaixo. Feito para o cano de 7\"; também serve nos canos mais longos."
+      },
+      "ru": {
+        "name": "Цевье для TTI Dracarys GEN-12 6\" M-LOK (Черное)",
+        "shortName": "GEN-12 6\" Черное",
+        "description": "Цевьё M-LOK 6\" для Dracarys GEN-12 в цвете чёрном, со сплошной верхней планкой и слотами M-LOK по бокам и снизу. Рассчитано на ствол 7\", подходит и к более длинным стволам."
+      }
+    },
+    "fleaPriceRoubles": 12500,
+    "handbookPriceRoubles": 10000,
+    "addtoTraders": true,
+    "traders": {
+      "5935c25fb3acc3127c3d8cd9": {
+        "58c6c43fb9c70fc9d06bf700": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 90,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "ad23abdbdea254f0e4ecde32": {
+    "itemTplToClone": "5ea16ada09aa976f2e7a51be",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "handguard_dracarys_gen12_mlok6_fde.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Weight": 0.22,
+      "Ergonomics": 4,
+      "Width": 2,
+      "ExtraSizeLeft": 1,
+      "Recoil": -1,
+      "ConflictingItems": [],
+      "Slots": [
+        {
+          "_id": "ade141b28c7008019cad3fc8",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_000",
+          "_parent": "ad23abdbdea254f0e4ecde32",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5b7be47f5acfc400170e2dd2",
+                  "6269220d70b6c02e665f2635",
+                  "6269545d0e57f218e4548ca2",
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "88c56d4d631c96312d22b4b8",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_001",
+          "_parent": "ad23abdbdea254f0e4ecde32",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5b7be47f5acfc400170e2dd2",
+                  "6269220d70b6c02e665f2635",
+                  "6269545d0e57f218e4548ca2",
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "bc2cf570c576729d28c59bf4",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_front",
+          "_parent": "ad23abdbdea254f0e4ecde32",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5ba26b01d4351e0085325a51",
+                  "5dfa3d950dee1b22f862eae0",
+                  "5c17804b2e2216152006c02f",
+                  "5fb6567747ce63734e3fa1dc",
+                  "5bc09a30d4351e00367fb7c8",
+                  "5c18b90d2e2216152142466b",
+                  "5fc0fa362770a0045c59c677",
+                  "5894a73486f77426d259076c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "c92a916efcd6ab572f2a8334",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_foregrip",
+          "_parent": "ad23abdbdea254f0e4ecde32",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5b7be4895acfc400170e2dd5",
+                  "57cffb66245977632f391a99",
+                  "57cffcd624597763133760c5",
+                  "57cffcdd24597763f5110006",
+                  "57cffce524597763b31685d8",
+                  "651a8bf3a8520e48047bf708",
+                  "651a8e529829226ceb67c319",
+                  "665d5d9e338229cfd6078da1",
+                  "665edce564fb556f940ab32a"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "TTI Dracarys GEN-12 6\" M-LOK handguard (FDE)",
+        "shortName": "GEN-12 6\" FDE",
+        "description": "A 6\" M-LOK handguard for the Dracarys GEN-12 in FDE, with a full-length top rail and M-LOK slots on both sides and the bottom. Made for the 7\" barrel; also fits the longer barrels."
+      },
+      "po": {
+        "name": "Guarda-mão TTI Dracarys GEN-12 6\" M-LOK (FDE)",
+        "shortName": "GEN-12 6\" FDE",
+        "description": "Guarda-mão M-LOK de 6\" para a Dracarys GEN-12 na cor FDE, com trilho superior inteiro e rasgos M-LOK nas laterais e embaixo. Feito para o cano de 7\"; também serve nos canos mais longos."
+      },
+      "ru": {
+        "name": "Цевье для TTI Dracarys GEN-12 6\" M-LOK (FDE)",
+        "shortName": "GEN-12 6\" FDE",
+        "description": "Цевьё M-LOK 6\" для Dracarys GEN-12 в цвете FDE, со сплошной верхней планкой и слотами M-LOK по бокам и снизу. Рассчитано на ствол 7\", подходит и к более длинным стволам."
+      }
+    },
+    "fleaPriceRoubles": 12500,
+    "handbookPriceRoubles": 10000,
+    "addtoTraders": true,
+    "traders": {
+      "5935c25fb3acc3127c3d8cd9": {
+        "bfaf55dbe230e5882f24806c": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 90,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "ff62ae5eb214827af6380e4a": {
+    "itemTplToClone": "5ea16ada09aa976f2e7a51be",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "handguard_dracarys_gen12_short_grey.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Weight": 0.16,
+      "Ergonomics": 3,
+      "Width": 1,
+      "ExtraSizeLeft": 1,
+      "Recoil": -1,
+      "ConflictingItems": [],
+      "Slots": [
+        {
+          "_id": "77a68881248daa0e2db1ec9c",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_000",
+          "_parent": "ff62ae5eb214827af6380e4a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "ae095599f38d5f150f434993",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_001",
+          "_parent": "ff62ae5eb214827af6380e4a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "b566f30fd38ad7ec7c96e769",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_002",
+          "_parent": "ff62ae5eb214827af6380e4a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "5a82b433eb3af74f01d9861a",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_front",
+          "_parent": "ff62ae5eb214827af6380e4a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5ba26b01d4351e0085325a51",
+                  "5dfa3d950dee1b22f862eae0",
+                  "5c17804b2e2216152006c02f",
+                  "5fb6567747ce63734e3fa1dc",
+                  "5bc09a30d4351e00367fb7c8",
+                  "5c18b90d2e2216152142466b",
+                  "5fc0fa362770a0045c59c677",
+                  "5894a73486f77426d259076c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "TTI Dracarys GEN-12 4\" M-LOK handguard (JW4 Grey)",
+        "shortName": "GEN-12 4\" Grey",
+        "description": "A short 4\" M-LOK handguard for the Dracarys GEN-12 in JW4 Grey, with a top rail and M-LOK slots on both sides and the bottom. Made for the 4.5\" barrel: it stops short of the muzzle threads."
+      },
+      "po": {
+        "name": "Guarda-mão TTI Dracarys GEN-12 4\" M-LOK (Cinza JW4)",
+        "shortName": "GEN-12 4\" Cinza",
+        "description": "Guarda-mão M-LOK curto, de 4\", para a Dracarys GEN-12 na cor cinza JW4, com trilho superior e rasgos M-LOK nas laterais e embaixo. Feito para o cano de 4,5\": termina antes da rosca da boca."
+      },
+      "ru": {
+        "name": "Цевье для TTI Dracarys GEN-12 4\" M-LOK (JW4 Grey)",
+        "shortName": "GEN-12 4\" Grey",
+        "description": "Короткое цевьё M-LOK 4\" для Dracarys GEN-12 в цвете JW4 Grey, с верхней планкой и слотами M-LOK по бокам и снизу. Рассчитано на ствол 4,5\": заканчивается перед резьбой дульного среза."
+      }
+    },
+    "fleaPriceRoubles": 10625,
+    "handbookPriceRoubles": 8500,
+    "addtoTraders": true,
+    "traders": {
+      "5935c25fb3acc3127c3d8cd9": {
+        "d668a7392837ea7c06ad0cc4": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 75,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "727231e3935e5e987ff45903": {
+    "itemTplToClone": "5ea16ada09aa976f2e7a51be",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "handguard_dracarys_gen12_short_black.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Weight": 0.16,
+      "Ergonomics": 3,
+      "Width": 1,
+      "ExtraSizeLeft": 1,
+      "Recoil": -1,
+      "ConflictingItems": [],
+      "Slots": [
+        {
+          "_id": "68bda7cfefcfbf0ed4468e96",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_000",
+          "_parent": "727231e3935e5e987ff45903",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "7fa91d12ff6c9713989ba5d8",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_001",
+          "_parent": "727231e3935e5e987ff45903",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "f1cfecb0c5c6def2e94d7f37",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_002",
+          "_parent": "727231e3935e5e987ff45903",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "d5da054a2b02b44403d07af2",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_front",
+          "_parent": "727231e3935e5e987ff45903",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5ba26b01d4351e0085325a51",
+                  "5dfa3d950dee1b22f862eae0",
+                  "5c17804b2e2216152006c02f",
+                  "5fb6567747ce63734e3fa1dc",
+                  "5bc09a30d4351e00367fb7c8",
+                  "5c18b90d2e2216152142466b",
+                  "5fc0fa362770a0045c59c677",
+                  "5894a73486f77426d259076c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "TTI Dracarys GEN-12 4\" M-LOK handguard (Black)",
+        "shortName": "GEN-12 4\" Black",
+        "description": "A short 4\" M-LOK handguard for the Dracarys GEN-12 in Black, with a top rail and M-LOK slots on both sides and the bottom. Made for the 4.5\" barrel: it stops short of the muzzle threads."
+      },
+      "po": {
+        "name": "Guarda-mão TTI Dracarys GEN-12 4\" M-LOK (Preta)",
+        "shortName": "GEN-12 4\" Preta",
+        "description": "Guarda-mão M-LOK curto, de 4\", para a Dracarys GEN-12 na cor preta, com trilho superior e rasgos M-LOK nas laterais e embaixo. Feito para o cano de 4,5\": termina antes da rosca da boca."
+      },
+      "ru": {
+        "name": "Цевье для TTI Dracarys GEN-12 4\" M-LOK (Черное)",
+        "shortName": "GEN-12 4\" Черное",
+        "description": "Короткое цевьё M-LOK 4\" для Dracarys GEN-12 в цвете чёрном, с верхней планкой и слотами M-LOK по бокам и снизу. Рассчитано на ствол 4,5\": заканчивается перед резьбой дульного среза."
+      }
+    },
+    "fleaPriceRoubles": 10625,
+    "handbookPriceRoubles": 8500,
+    "addtoTraders": true,
+    "traders": {
+      "5935c25fb3acc3127c3d8cd9": {
+        "ee56f97b4d5c9a06c42b9f6e": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 75,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "52ede9dde9671ded9d3ce2ee": {
+    "itemTplToClone": "5ea16ada09aa976f2e7a51be",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "handguard_dracarys_gen12_short_fde.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Weight": 0.16,
+      "Ergonomics": 3,
+      "Width": 1,
+      "ExtraSizeLeft": 1,
+      "Recoil": -1,
+      "ConflictingItems": [],
+      "Slots": [
+        {
+          "_id": "104a4f23d0cc5ee8cb5114c9",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_000",
+          "_parent": "52ede9dde9671ded9d3ce2ee",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "ab3b607dc9b23336d92b1d8c",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_001",
+          "_parent": "52ede9dde9671ded9d3ce2ee",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "23eccc91f669afe73bb216bf",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_002",
+          "_parent": "52ede9dde9671ded9d3ce2ee",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "1655781e1e9cdf2e3ac1d5b7",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_front",
+          "_parent": "52ede9dde9671ded9d3ce2ee",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5ba26b01d4351e0085325a51",
+                  "5dfa3d950dee1b22f862eae0",
+                  "5c17804b2e2216152006c02f",
+                  "5fb6567747ce63734e3fa1dc",
+                  "5bc09a30d4351e00367fb7c8",
+                  "5c18b90d2e2216152142466b",
+                  "5fc0fa362770a0045c59c677",
+                  "5894a73486f77426d259076c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "TTI Dracarys GEN-12 4\" M-LOK handguard (FDE)",
+        "shortName": "GEN-12 4\" FDE",
+        "description": "A short 4\" M-LOK handguard for the Dracarys GEN-12 in FDE, with a top rail and M-LOK slots on both sides and the bottom. Made for the 4.5\" barrel: it stops short of the muzzle threads."
+      },
+      "po": {
+        "name": "Guarda-mão TTI Dracarys GEN-12 4\" M-LOK (FDE)",
+        "shortName": "GEN-12 4\" FDE",
+        "description": "Guarda-mão M-LOK curto, de 4\", para a Dracarys GEN-12 na cor FDE, com trilho superior e rasgos M-LOK nas laterais e embaixo. Feito para o cano de 4,5\": termina antes da rosca da boca."
+      },
+      "ru": {
+        "name": "Цевье для TTI Dracarys GEN-12 4\" M-LOK (FDE)",
+        "shortName": "GEN-12 4\" FDE",
+        "description": "Короткое цевьё M-LOK 4\" для Dracarys GEN-12 в цвете FDE, с верхней планкой и слотами M-LOK по бокам и снизу. Рассчитано на ствол 4,5\": заканчивается перед резьбой дульного среза."
+      }
+    },
+    "fleaPriceRoubles": 10625,
+    "handbookPriceRoubles": 8500,
+    "addtoTraders": true,
+    "traders": {
+      "5935c25fb3acc3127c3d8cd9": {
+        "d25d670765a738cf35faf083": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 75,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

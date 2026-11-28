@@ -455,7 +455,8 @@
                 "cubemaps",
                 "shaders",
                 "dracarys12_tex_grey.bundle",
-                "dracarys12_tex_normal.bundle"
+                "dracarys12_tex_normal.bundle",
+                "dracarys12_tex_r3.bundle"
             ]
         },
         {
@@ -475,7 +476,8 @@
                 "cubemaps",
                 "shaders",
                 "dracarys12_tex_black.bundle",
-                "dracarys12_tex_normal.bundle"
+                "dracarys12_tex_normal.bundle",
+                "dracarys12_tex_r3.bundle"
             ]
         },
         {
@@ -495,7 +497,8 @@
                 "cubemaps",
                 "shaders",
                 "dracarys12_tex_fde.bundle",
-                "dracarys12_tex_normal.bundle"
+                "dracarys12_tex_normal.bundle",
+                "dracarys12_tex_r3.bundle"
             ]
         },
         {
@@ -1264,6 +1267,100 @@
                 "cubemaps",
                 "shaders"
             ]
+        },
+        {
+            "key": "barrel_dracarys_gen12_178mm_12g.bundle",
+            "dependencyKeys": [
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "assets/content/items/mods/barrels/barrel_ar15_370mm_textures.bundle",
+                "assets/systems/effects/smoke.bundle",
+                "cubemaps",
+                "shaders",
+                "dracarys12_tex_grey.bundle",
+                "dracarys12_tex_normal.bundle"
+            ]
+        },
+        {
+            "key": "barrel_dracarys_gen12_114mm_12g.bundle",
+            "dependencyKeys": [
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "assets/content/items/mods/barrels/barrel_ar15_370mm_textures.bundle",
+                "assets/systems/effects/smoke.bundle",
+                "cubemaps",
+                "shaders",
+                "dracarys12_tex_grey.bundle",
+                "dracarys12_tex_normal.bundle"
+            ]
+        },
+        {
+            "key": "handguard_dracarys_gen12_mlok6_grey.bundle",
+            "dependencyKeys": [
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "cubemaps",
+                "shaders",
+                "dracarys12_tex_grey.bundle",
+                "dracarys12_tex_normal.bundle",
+                "dracarys12_tex_r3.bundle"
+            ]
+        },
+        {
+            "key": "handguard_dracarys_gen12_short_grey.bundle",
+            "dependencyKeys": [
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "cubemaps",
+                "shaders",
+                "dracarys12_tex_grey.bundle",
+                "dracarys12_tex_normal.bundle",
+                "dracarys12_tex_r3.bundle"
+            ]
+        },
+        {
+            "key": "handguard_dracarys_gen12_mlok6_black.bundle",
+            "dependencyKeys": [
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "cubemaps",
+                "shaders",
+                "dracarys12_tex_black.bundle",
+                "dracarys12_tex_normal.bundle",
+                "dracarys12_tex_r3.bundle"
+            ]
+        },
+        {
+            "key": "handguard_dracarys_gen12_short_black.bundle",
+            "dependencyKeys": [
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "cubemaps",
+                "shaders",
+                "dracarys12_tex_black.bundle",
+                "dracarys12_tex_normal.bundle",
+                "dracarys12_tex_r3.bundle"
+            ]
+        },
+        {
+            "key": "handguard_dracarys_gen12_mlok6_fde.bundle",
+            "dependencyKeys": [
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "cubemaps",
+                "shaders",
+                "dracarys12_tex_fde.bundle",
+                "dracarys12_tex_normal.bundle",
+                "dracarys12_tex_r3.bundle"
+            ]
+        },
+        {
+            "key": "handguard_dracarys_gen12_short_fde.bundle",
+            "dependencyKeys": [
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "cubemaps",
+                "shaders",
+                "dracarys12_tex_fde.bundle",
+                "dracarys12_tex_normal.bundle",
+                "dracarys12_tex_r3.bundle"
+            ]
+        },
+        {
+            "key": "dracarys12_tex_r3.bundle",
+            "dependencyKeys": []
         }
     ]
 }

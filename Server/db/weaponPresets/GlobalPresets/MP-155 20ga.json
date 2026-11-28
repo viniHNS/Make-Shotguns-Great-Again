@@ -1,0 +1,45 @@
+{
+  "4dddc4b5e0fa994c64879555": {
+    "_id": "4dddc4b5e0fa994c64879555",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "MP-155 20ga",
+    "_encyclopedia": "1eaefce0d760a85eae1ac887",
+    "_parent": "78cad9a7ee22a6d40d794e82",
+    "_items": [
+      {
+        "_id": "78cad9a7ee22a6d40d794e82",
+        "_tpl": "1eaefce0d760a85eae1ac887",
+        "upd": {
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "fcc4889748dab5d4648b89e4",
+        "_tpl": "f5165b452cec17faa85c79bd",
+        "parentId": "78cad9a7ee22a6d40d794e82",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "d5ee0e278e285ef46c5e1bef",
+        "_tpl": "4e9503a229dcfc6faf466afa",
+        "parentId": "78cad9a7ee22a6d40d794e82",
+        "slotId": "mod_handguard"
+      },
+      {
+        "_id": "dffd831ee9d8259ff9da3381",
+        "_tpl": "0ff2461ecc23a7bba12261ac",
+        "parentId": "78cad9a7ee22a6d40d794e82",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "8f892024b46f8578cd82e03d",
+        "_tpl": "3456da9e1b57f60ca3fe145d",
+        "parentId": "78cad9a7ee22a6d40d794e82",
+        "slotId": "mod_stock"
+      }
+    ]
+  }
+}

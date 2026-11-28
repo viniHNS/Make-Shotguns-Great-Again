@@ -1,0 +1,72 @@
+{
+  "e67112fa120b55abc5742e43": {
+    "_id": "e67112fa120b55abc5742e43",
+    "_type": "Preset",
+    "_changeWeaponName": true,
+    "_name": "TTI Dracarys GEN-12 Shorty",
+    "_parent": "8fd9b0d626f67ef687be135c",
+    "_items": [
+      {
+        "_id": "8fd9b0d626f67ef687be135c",
+        "_tpl": "5db7c8f937454c211a9b6abf",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "ea7d5a950cb4143acced7690",
+        "_tpl": "c51219273cbdb3d240faf698",
+        "parentId": "8fd9b0d626f67ef687be135c",
+        "slotId": "mod_pistol_grip"
+      },
+      {
+        "_id": "3e21ce629e438428cd5fa372",
+        "_tpl": "5649be884bdc2d79388b4577",
+        "parentId": "8fd9b0d626f67ef687be135c",
+        "slotId": "mod_stock"
+      },
+      {
+        "_id": "5d951bb97da2957edc48b28c",
+        "_tpl": "5ea40da664d336517d40e641",
+        "parentId": "3e21ce629e438428cd5fa372",
+        "slotId": "mod_stock_000"
+      },
+      {
+        "_id": "98e5750b07665acbce115dc4",
+        "_tpl": "3c893ca0df864892c4970258",
+        "parentId": "8fd9b0d626f67ef687be135c",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "317bccc58ead392d1d336746",
+        "_tpl": "f00ba3722e268faae8e382a8",
+        "parentId": "8fd9b0d626f67ef687be135c",
+        "slotId": "mod_reciever"
+      },
+      {
+        "_id": "5e91ae2c132f9885c2b50ac5",
+        "_tpl": "880271055d4dc2c3c0f0f34b",
+        "parentId": "317bccc58ead392d1d336746",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "efa6485ab3e3b8e78c27a112",
+        "_tpl": "d3ae7dd7cb8a4ef4cf189925",
+        "parentId": "5e91ae2c132f9885c2b50ac5",
+        "slotId": "mod_muzzle"
+      },
+      {
+        "_id": "2a9ec09eb7de4099e213c206",
+        "_tpl": "ff62ae5eb214827af6380e4a",
+        "parentId": "317bccc58ead392d1d336746",
+        "slotId": "mod_handguard"
+      }
+    ]
+  }
+}

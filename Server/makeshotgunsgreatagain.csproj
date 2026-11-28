@@ -8,7 +8,7 @@
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <AssemblyName>makeshotgunsgreatagain</AssemblyName>
     <RootNamespace>makeshotgunsgreatagain</RootNamespace>
-    <Version>1.20.0</Version>
+    <Version>1.21.0</Version>
     <Authors>ViniHNS</Authors>
     <Company>viniHNS</Company>
     <Product>Make-Shotguns-Great-Again</Product>
@@ -75,6 +75,8 @@
 
     <MakeDir Directories="$(TempPackageDir)\BepInEx\plugins" />
     <Copy SourceFiles="$(ProjectDir)..\Client\bin\$(Configuration)\netstandard2.1\$(AssemblyName).dll" DestinationFolder="$(TempPackageDir)\BepInEx\plugins" />
+    <Copy SourceFiles="$(ProjectDir)..\Client\Assets\aa12_sounds.bundle" DestinationFolder="$(TempPackageDir)\BepInEx\plugins\$(AssemblyName)" />
+    <Copy SourceFiles="$(ProjectDir)..\Client\Assets\gen12fa_sounds.bundle" DestinationFolder="$(TempPackageDir)\BepInEx\plugins\$(AssemblyName)" />
     <ZipDirectory SourceDirectory="$(TempPackageDir)" DestinationFile="$(ProjectDir)..\$(ZipFileName)" Overwrite="true" />
 
     <RemoveDir Directories="$(TempPackageDir)" />

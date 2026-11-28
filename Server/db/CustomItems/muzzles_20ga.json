@@ -1,0 +1,299 @@
+{
+  "436f8124763327e90d0e9910": {
+    "itemTplToClone": "560838c94bdc2d77798b4569",
+    "parentId": "550aa4dd4bdc2dc9348b4569",
+    "handbookParentId": "5b5f72f786f77447ec5d7702",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/muzzle/muzzle_12g_remington_tactical_12.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "Remington Tactical Choke 20ga",
+        "shortName": "RTC 20ga",
+        "description": "A 20 gauge version of the Remington Tactical Choke. It fits 20 gauge barrels and muzzle threads only."
+      },
+      "po": {
+        "name": "Choke Remington Tactical Choke 20ga",
+        "shortName": "RTC 20ga",
+        "description": "Versão calibre 20 do Remington Tactical Choke. Serve só em canos e roscas de calibre 20."
+      },
+      "ru": {
+        "name": "Чок Remington \"Tactical Choke\" 20к",
+        "shortName": "RTC 20к",
+        "description": "Вариант чока Remington «Tactical Choke» под 20 калибр. Подходит только к стволам и резьбе 20 калибра."
+      }
+    },
+    "fleaPriceRoubles": 23341,
+    "handbookPriceRoubles": 2087,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "58330581ace78e27b8b10cee": {
+        "570cbe1aa110cbe50667aacc": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 5
+          },
+          "barters": [
+            {
+              "count": 2401,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "ef55024e9f8c90b774307d5a": {
+    "itemTplToClone": "5b363dea5acfc4771e1c5e7e",
+    "parentId": "550aa4dd4bdc2dc9348b4569",
+    "handbookParentId": "5b5f72f786f77447ec5d7702",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/muzzle/muzzle_12g_silencerco_salvo_adaper_12g.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "8154c08666c6fbea590f6ea8",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "ef55024e9f8c90b774307d5a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5b363dd25acfc4001a598fd2"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "SilencerCo Salvo 12 20ga choke adapter",
+        "shortName": "20ga adpt.",
+        "description": "A 20 gauge version of the SilencerCo Salvo 12 choke adapter. It fits 20 gauge barrels and muzzle threads only. The SilencerCo Salvo 12 suppressor mounts on it: its bore is wide enough for 20 gauge shot."
+      },
+      "po": {
+        "name": "Adaptador de choke 20ga SilencerCo Salvo 12",
+        "shortName": "20ga adapt.",
+        "description": "Versão calibre 20 do adaptador de choke SilencerCo Salvo 12. Serve só em canos e roscas de calibre 20. Nele vai o supressor SilencerCo Salvo 12, cujo furo é largo o bastante para a carga de calibre 20."
+      },
+      "ru": {
+        "name": "Чок-адаптер SilencerCo \"Salvo 12\" 20к",
+        "shortName": "20к адапт.",
+        "description": "Вариант чок-адаптера SilencerCo «Salvo 12» под 20 калибр. Подходит только к стволам и резьбе 20 калибра. На него ставится глушитель SilencerCo «Salvo 12», канал которого достаточно широк для дроби 20 калибра."
+      }
+    },
+    "fleaPriceRoubles": 13394,
+    "handbookPriceRoubles": 600,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "02286b3503c9be45d244b3e0": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 4
+          },
+          "barters": [
+            {
+              "count": 900,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "06056ea731c1afad42cd6ef6": {
+    "itemTplToClone": "5c0111ab0db834001966914d",
+    "parentId": "550aa4dd4bdc2dc9348b4569",
+    "handbookParentId": "5b5f72f786f77447ec5d7702",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/muzzle/muzzle_12g_me_muzzle_adapter_cylinder_12g.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "fa3c07fa4770ae37f45ab26d",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "06056ea731c1afad42cd6ef6",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "d645fb3c97adcbb3dd45ffa3",
+                  "021759f0cd517f267d343833",
+                  "59c0ec5b86f77435b128bfca"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "ME Cylinder 20ga muzzle adapter",
+        "shortName": "Cylinder 20ga",
+        "description": "A 20 gauge version of the ME Cylinder muzzle adapter. It fits 20 gauge barrels and muzzle threads only. It takes 20 gauge muzzle brakes and the Hexagon 12K suppressor."
+      },
+      "po": {
+        "name": "Adaptador de boca ME Cylinder 20ga",
+        "shortName": "Cylinder 20ga",
+        "description": "Versão calibre 20 do adaptador de boca ME Cylinder. Serve só em canos e roscas de calibre 20. Recebe freios de boca de calibre 20 e o supressor Hexagon 12K."
+      },
+      "ru": {
+        "name": "Дульный переходник 20к ME \"Цилиндр\"",
+        "shortName": "Цилиндр 20к",
+        "description": "Вариант дульного переходника ME «Цилиндр» под 20 калибр. Подходит только к стволам и резьбе 20 калибра. На него ставятся дульные тормоза 20 калибра и глушитель Hexagon 12K."
+      }
+    },
+    "fleaPriceRoubles": 7499,
+    "handbookPriceRoubles": 1612,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "ba1930cf2b4871a2f40d4d27": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 1694,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "d645fb3c97adcbb3dd45ffa3": {
+    "itemTplToClone": "58272d7f2459774f6311ddfd",
+    "parentId": "550aa4dd4bdc2dc9348b4569",
+    "handbookParentId": "5b5f72f786f77447ec5d7702",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/muzzle/muzzle_12g_red_heat_gk-02_12g.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "GK-02 20ga muzzle brake",
+        "shortName": "GK-02 20ga",
+        "description": "A 20 gauge version of the GK-02 muzzle brake. It fits 20 gauge barrels and muzzle threads only."
+      },
+      "po": {
+        "name": "Freio de boca GK-02 20ga",
+        "shortName": "GK-02 20ga",
+        "description": "Versão calibre 20 do freio de boca GK-02. Serve só em canos e roscas de calibre 20."
+      },
+      "ru": {
+        "name": "Дульный тормоз-компенсатор \"ГК-02\" 20к",
+        "shortName": "ГК-02 20к",
+        "description": "Вариант дульного тормоза-компенсатора «ГК-02» под 20 калибр. Подходит только к стволам и резьбе 20 калибра."
+      }
+    },
+    "fleaPriceRoubles": 19076,
+    "handbookPriceRoubles": 3034,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "552d7d1054766bf1ebd3a8c3": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 3187,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "021759f0cd517f267d343833": {
+    "itemTplToClone": "59fb137a86f7740adb646af1",
+    "parentId": "550aa4dd4bdc2dc9348b4569",
+    "handbookParentId": "5b5f72f786f77447ec5d7702",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/muzzle/muzzle_saiga12_css_monster_caw_large_12g.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "Tromix Monster Claw 20ga muzzle brake",
+        "shortName": "MClaw 20ga",
+        "description": "A 20 gauge version of the Tromix Monster Claw muzzle brake. It fits 20 gauge barrels and muzzle threads only."
+      },
+      "po": {
+        "name": "Freio de boca Tromix Monster Claw 20ga",
+        "shortName": "MClaw 20ga",
+        "description": "Versão calibre 20 do freio de boca Tromix Monster Claw. Serve só em canos e roscas de calibre 20."
+      },
+      "ru": {
+        "name": "Дульный тормоз Tromix \"Monster Claw\" 20к",
+        "shortName": "MClaw 20к",
+        "description": "Вариант дульного тормоза Tromix «Monster Claw» под 20 калибр. Подходит только к стволам и резьбе 20 калибра."
+      }
+    },
+    "fleaPriceRoubles": 15122,
+    "handbookPriceRoubles": 6598,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "c6851c823e187dae8b5db6f4": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 6598,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

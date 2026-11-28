@@ -44,6 +44,11 @@
         "shortName": ".700 FMJ",
         "description": "The .700 Nitro Express (17.8×89mmR) is a big game rifle cartridge made by Holland & Holland, London, England. It was developed in 1988 by Jim Bell and William Feldstein and built by H&H. The recoil is substantial, and the rifle is only available from H&H as a bespoke item. The .700 Nitro Express is a straight rimmed cartridge designed for use in single-shot and double rifles."
       },
+      "po": {
+        "name": ".700 Nitro Express FMJ",
+        "shortName": ".700 FMJ",
+        "description": "O .700 Nitro Express (17,8×89mmR) é um cartucho de rifle para caça grossa criado pela Holland & Holland, de Londres, Inglaterra. Foi desenvolvido em 1988 por Jim Bell e William Feldstein e produzido pela H&H. O recuo é enorme, e o rifle só é vendido pela H&H sob encomenda. O .700 Nitro Express é um cartucho reto com aro, projetado para rifles de tiro único e de cano duplo."
+      },
       "ru": {
         "name": ".700 Nitro Express FMJ",
         "shortName": ".700 FMJ",

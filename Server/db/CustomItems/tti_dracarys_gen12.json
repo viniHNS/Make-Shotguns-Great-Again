@@ -231,7 +231,9 @@
               {
                 "Filter": [
                   "59826745f24ffdc4e68ce11f",
-                  "f6c450b3547026ceda23d7d4"
+                  "f6c450b3547026ceda23d7d4",
+                  "92d8f9f79de51f76d21969af",
+                  "880271055d4dc2c3c0f0f34b"
                 ],
                 "Shift": 0
               }
@@ -280,9 +282,12 @@
                   "6087e0336d0bd7580617bb7a",
                   "63888bbd28e5cc32cc09d2b6",
                   "647de824196bf69818044c93",
-                  "68a5dc0c2cd64a8b58023b87",
-                  "68a6fff085a17dc1cb008066",
-                  "68a7000d7708ac5120060527"
+                  "db66562b032f565e0a9c3687",
+                  "5c354bba6b26ac23c62096a7",
+                  "ad23abdbdea254f0e4ecde32",
+                  "ff62ae5eb214827af6380e4a",
+                  "727231e3935e5e987ff45903",
+                  "52ede9dde9671ded9d3ce2ee"
                 ],
                 "Shift": 0
               }
@@ -472,7 +477,9 @@
               {
                 "Filter": [
                   "59826745f24ffdc4e68ce11f",
-                  "f6c450b3547026ceda23d7d4"
+                  "f6c450b3547026ceda23d7d4",
+                  "92d8f9f79de51f76d21969af",
+                  "880271055d4dc2c3c0f0f34b"
                 ],
                 "Shift": 0
               }
@@ -521,9 +528,12 @@
                   "6087e0336d0bd7580617bb7a",
                   "63888bbd28e5cc32cc09d2b6",
                   "647de824196bf69818044c93",
-                  "68a5dc0c2cd64a8b58023b87",
-                  "68a6fff085a17dc1cb008066",
-                  "68a7000d7708ac5120060527"
+                  "db66562b032f565e0a9c3687",
+                  "5c354bba6b26ac23c62096a7",
+                  "ad23abdbdea254f0e4ecde32",
+                  "ff62ae5eb214827af6380e4a",
+                  "727231e3935e5e987ff45903",
+                  "52ede9dde9671ded9d3ce2ee"
                 ],
                 "Shift": 0
               }
@@ -713,7 +723,9 @@
               {
                 "Filter": [
                   "59826745f24ffdc4e68ce11f",
-                  "f6c450b3547026ceda23d7d4"
+                  "f6c450b3547026ceda23d7d4",
+                  "92d8f9f79de51f76d21969af",
+                  "880271055d4dc2c3c0f0f34b"
                 ],
                 "Shift": 0
               }
@@ -762,9 +774,12 @@
                   "6087e0336d0bd7580617bb7a",
                   "63888bbd28e5cc32cc09d2b6",
                   "647de824196bf69818044c93",
-                  "68a5dc0c2cd64a8b58023b87",
-                  "68a6fff085a17dc1cb008066",
-                  "68a7000d7708ac5120060527"
+                  "db66562b032f565e0a9c3687",
+                  "5c354bba6b26ac23c62096a7",
+                  "ad23abdbdea254f0e4ecde32",
+                  "ff62ae5eb214827af6380e4a",
+                  "727231e3935e5e987ff45903",
+                  "52ede9dde9671ded9d3ce2ee"
                 ],
                 "Shift": 0
               }
@@ -1588,7 +1603,12 @@
       "Ergonomics": -5,
       "ExtraSizeLeft": 2,
       "Recoil": -3,
-      "ConflictingItems": [],
+      "ConflictingItems": [
+        "5c78f2612e221600114c9f0d",
+        "5d122e7bd7ad1a07102d6d7f",
+        "5c78f26f2e221601da3581d1",
+        "5c78f2792e221600106f4683"
+      ],
       "Slots": [
         {
           "_id": "29de288751b5ae36610a78e3",

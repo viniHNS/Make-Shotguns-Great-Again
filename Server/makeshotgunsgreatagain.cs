@@ -17,7 +17,7 @@ public record ModMetadata : IModMetadata
     public string ModGuid { get; init; } = "com.vinihns.makeshotgunsgreatagain";
     public string Name { get; init; } = "Make Shotguns Great Again";
     public string Author { get; init; } = "ViniHNS";
-    public SemanticVersioning.Version Version { get; init; } = new("1.20.0");
+    public SemanticVersioning.Version Version { get; init; } = new("1.21.0");
     public Range SptVersion { get; init; } = new("~4.1.6");
     public string License { get; init; } = "MIT";
     public bool HasPrepatcher { get; init; } = false;
@@ -60,6 +60,15 @@ public class Mod(
     private const string AA12_GEN1_TPL = "66ffa9b66e19cc902401c5e8";
     private const string AA12_GEN2_TPL = "67124dcfa3541f2a1f0e788b";
 
+    // 342mm and 417mm threaded barrels
+    private static readonly string[] AA12_THREADED_BARREL_TPLS = ["670fd03dc424cf758f006946", "670fd0a8d8d4eae4790c8187"];
+
+    // ME Cylinder muzzle adapter, Remington Tactical Choke, SilencerCo Salvo 12 choke adapter
+    private static readonly string[] AA12_EXTRA_MUZZLE_TPLS =
+    [
+        "5c0111ab0db834001966914d", "560838c94bdc2d77798b4569", "5b363dea5acfc4771e1c5e7e",
+    ];
+
 
     private const string MP155_ULTIMA_HANDGUARD_TPL = "606ee5c81246154cad35d65e";
     private const string SPRM_RAIL_MOUNT_TPL = "55d48a634bdc2d8b2f8b456a";
@@ -83,6 +92,24 @@ public class Mod(
     private static readonly List<string> NEW_545_BUCK_AMMO_IDS =
     [
         "6995e5f38ebb130aec79e509"
+    ];
+
+    // The mod's rounds, by caliber, for the ammoStackSizes option in config.json.
+    private static readonly List<string> STACK_12GA_AMMO_IDS =
+    [
+        "6911031c1e9fa1008ce6e1aa", "69111bf76c4be2b06bd0745c", "69111d386d6226b577e619b1", "69111e8fab39296e6f0f310a",
+        "6911202ab8757755a4d62f3c", "698924bf6dcd41ac313f5921", "699358094978fa2d65f4dcf3"
+    ];
+
+    private static readonly List<string> STACK_410_AMMO_IDS =
+    [
+        "3ed19bd544854f098ce5c2bb", "36d2e4ec1ac64ab19d477d5b", "6aea74e19d394c03816fd104",
+        "ccec315b9227caf97592e926", "225fd87e0b4eadfdee2697b2", "85a2114be976cd2e1cf0ebe7"
+    ];
+
+    private static readonly List<string> STACK_700_NITRO_AMMO_IDS =
+    [
+        "6910e1cbbd20f63a9791742e", "25c870f3b572c2f2db00bfb8", "2469576cb545e234792b3d35", "dcbc76154efbfbc64506f30e"
     ];
 
 
@@ -187,6 +214,47 @@ public class Mod(
         AddNew545CartridgesToAssaultRifles();
         ModifyRails();
         ApplyBotAmmoConfig(config);
+        ApplyAmmoStackSizes(config.AmmoStackSizes ?? new AmmoStackSizes());
+    }
+
+    /// <summary>
+    /// Sets the stack size of the mod's rounds from config.json (ammoStackSizes).
+    /// Values below 1 keep the round's current stack size.
+    /// </summary>
+    private void ApplyAmmoStackSizes(AmmoStackSizes stacks)
+    {
+        var groups = new (string Caliber, int Size, List<string> Ids)[]
+        {
+            ("12ga", stacks.Shotgun12ga, STACK_12GA_AMMO_IDS),
+            (".410", stacks.Shotgun410, STACK_410_AMMO_IDS),
+            (".700 Nitro", stacks.Nitro700, STACK_700_NITRO_AMMO_IDS),
+            ("5.45x39", stacks.Rifle545x39, NEW_545_BUCK_AMMO_IDS)
+        };
+
+        foreach (var (caliber, size, ids) in groups)
+        {
+            if (size < 1)
+            {
+                logger.Error($"[MSGA] ammoStackSizes \"{caliber}\" is {size}; it must be 1 or more. Keeping the current stack size.");
+                continue;
+            }
+
+            int changed = 0;
+            foreach (var id in ids)
+            {
+                if (templateTable.Items.TryGetValue(new MongoId(id), out var ammo) && ammo?.Properties != null)
+                {
+                    ammo.Properties.StackMaxSize = size;
+                    changed++;
+                }
+                else
+                {
+                    LogDebug($"[MSGA] Could not find round {id} to set its stack size.");
+                }
+            }
+
+            LogDebug($"[MSGA] Stack size {size} set on {changed} {caliber} round(s).");
+        }
     }
 
     private ModConfig _config = new();
@@ -281,6 +349,14 @@ public class Mod(
         else
         {
             LogDebug($"Could not find AA-12 GEN2 ({AA12_GEN2_TPL}) to modify.");
+        }
+
+        if (_config.Aa12MuzzleDevices)
+        {
+            foreach (var barrelId in AA12_THREADED_BARREL_TPLS)
+            {
+                AddAa12MuzzleDevices(barrelId);
+            }
         }
 
         // --- Modify MTs-255 ---
@@ -597,6 +673,34 @@ public class Mod(
         aa12.Properties.BFirerate = 450;
         aa12.Properties.RecoilForceUp -= 30;
         aa12.Properties.RecoilForceBack -= 30;
+    }
+
+    /// <summary>
+    /// AA-12 threaded barrels also take the other 12ga muzzle adapters (aa12MuzzleDevices in config.json).
+    /// </summary>
+    private void AddAa12MuzzleDevices(string barrelId)
+    {
+        var items = templateTable.Items;
+        var filter = items.TryGetValue(barrelId, out var barrel)
+            ? barrel.Properties?.Slots?.FirstOrDefault(slot => slot.Name == "mod_muzzle")?.Properties?.Filters?.FirstOrDefault()
+            : null;
+        if (filter?.Filter == null)
+        {
+            LogDebug($"Could not find the mod_muzzle filter on AA-12 barrel ({barrelId}).");
+            return;
+        }
+
+        // A new set instead of editing the old one, which another item may share. Only items that exist are added.
+        var merged = new HashSet<MongoId>(filter.Filter);
+        foreach (var id in AA12_EXTRA_MUZZLE_TPLS)
+        {
+            if (items.ContainsKey(id))
+            {
+                merged.Add(id);
+            }
+        }
+
+        filter.Filter = merged;
     }
 
     private void ModifySaiga12K(TemplateItem saiga12k)

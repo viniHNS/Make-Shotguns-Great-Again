@@ -1,0 +1,84 @@
+{
+  "5935c25fb3acc3127c3d8cd9": {
+    "items": [
+      {
+        "_id": "ba5beb90db40c390ca37c900",
+        "_tpl": "5db7c8f937454c211a9b6abf",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          },
+          "StackObjectsCount": 999999,
+          "UnlimitedCount": true
+        },
+        "parentId": "hideout",
+        "slotId": "hideout"
+      },
+      {
+        "_id": "a7d1e443d990a1a2ce8d2cc3",
+        "_tpl": "c51219273cbdb3d240faf698",
+        "parentId": "ba5beb90db40c390ca37c900",
+        "slotId": "mod_pistol_grip"
+      },
+      {
+        "_id": "4293e3317455d1094a4565b8",
+        "_tpl": "5649be884bdc2d79388b4577",
+        "parentId": "ba5beb90db40c390ca37c900",
+        "slotId": "mod_stock"
+      },
+      {
+        "_id": "ad9f3ec16f37999644d919b1",
+        "_tpl": "5ea40da664d336517d40e641",
+        "parentId": "4293e3317455d1094a4565b8",
+        "slotId": "mod_stock_000"
+      },
+      {
+        "_id": "180b7366ae62747e7d5c4b93",
+        "_tpl": "3c893ca0df864892c4970258",
+        "parentId": "ba5beb90db40c390ca37c900",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "637ccd7fe8f9cf661340052c",
+        "_tpl": "f00ba3722e268faae8e382a8",
+        "parentId": "ba5beb90db40c390ca37c900",
+        "slotId": "mod_reciever"
+      },
+      {
+        "_id": "9850fc99fed4905f41494231",
+        "_tpl": "880271055d4dc2c3c0f0f34b",
+        "parentId": "637ccd7fe8f9cf661340052c",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "8658be293e350082d248b255",
+        "_tpl": "d3ae7dd7cb8a4ef4cf189925",
+        "parentId": "9850fc99fed4905f41494231",
+        "slotId": "mod_muzzle"
+      },
+      {
+        "_id": "5a7d793bc38164d925b721fd",
+        "_tpl": "ff62ae5eb214827af6380e4a",
+        "parentId": "637ccd7fe8f9cf661340052c",
+        "slotId": "mod_handguard"
+      }
+    ],
+    "barter_scheme": {
+      "ba5beb90db40c390ca37c900": [
+        [
+          {
+            "_tpl": "5696686a4bdc2da3298b456a",
+            "count": 1050
+          }
+        ]
+      ]
+    },
+    "loyal_level_items": {
+      "ba5beb90db40c390ca37c900": 3
+    }
+  }
+}
