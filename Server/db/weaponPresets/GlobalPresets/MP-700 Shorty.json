@@ -1,0 +1,31 @@
+{
+  "a6bf29be2762e9b4a986e0e0": {
+    "_id": "a6bf29be2762e9b4a986e0e0",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "MP-700 Shorty",
+    "_encyclopedia": "6a8103d9e2f14c7b9a5d3e01",
+    "_parent": "5037862c1d56def1a106bbba",
+    "_items": [
+      {
+        "_id": "5037862c1d56def1a106bbba",
+        "_tpl": "6a8103d9e2f14c7b9a5d3e01",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "926ffe3465d38c5ccad3cb82",
+        "_tpl": "6a8103f0d6a84f2c8b6e5104",
+        "parentId": "5037862c1d56def1a106bbba",
+        "slotId": "mod_barrel"
+      }
+    ]
+  }
+}

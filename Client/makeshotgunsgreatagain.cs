@@ -12,7 +12,7 @@ using UnityEngine.UI;
 
 namespace makeshotgunsgreatagain
 {
-    [BepInPlugin("com.vinihns.makeshotgunsgreatagain", "makeshotgunsgreatagain", "1.21.0")]
+    [BepInPlugin("com.vinihns.makeshotgunsgreatagain", "makeshotgunsgreatagain", "1.22.0")]
     public class Plugin : BaseUnityPlugin
     {
         public static ManualLogSource LogSource;

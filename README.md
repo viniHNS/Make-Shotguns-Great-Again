@@ -4,9 +4,10 @@
 
 Shotguns done right for SPT 4.1.6: better vanilla shotguns, new guns, attachments and ammo, Dragon's Breath sparks, and a malfunction overhaul.
 
-![Version](https://img.shields.io/badge/version-1.21.0-orange?style=flat)
+![Version](https://img.shields.io/badge/version-1.22.0-orange?style=flat)
 ![SPT](https://img.shields.io/badge/SPT-4.1.6-blue?style=flat)
 ![WTT-CommonLib](https://img.shields.io/badge/WTT--CommonLib-3.0.6-purple?style=flat)
+![Lots of Ammo](https://img.shields.io/badge/Lots%20of%20Ammo-2.0.1-yellow?style=flat)
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=flat&logo=dotnet)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat)
 
@@ -56,7 +57,7 @@ Shotguns done right for SPT 4.1.6: better vanilla shotguns, new guns, attachment
 
 ## Install
 
-Install [WTT-CommonLib](https://github.com/GrooveypenguinX/WTT-CommonLib) **3.0.6** or newer (3.0.x) first. Then extract `makeshotgunsgreatagain.zip` into your SPT game folder:
+Install [WTT-CommonLib](https://github.com/GrooveypenguinX/WTT-CommonLib) **3.0.6** or newer (3.0.x) and [Lots of Ammo](https://github.com/viniHNS/Lots-of-Ammo) **2.0.1** or newer (2.0.x) first. Then extract `makeshotgunsgreatagain.zip` into your SPT game folder:
 
 ```
 <game folder>/
@@ -239,8 +240,14 @@ Completing a quest unlocks its purchase offer; the trader loyalty requirement st
 | .410/65 lead birdshot | Jaeger LL1 (70 ₽) | — |
 | .410/65 000 buckshot | Jaeger LL2 (125 ₽) | — |
 | .410/65 lead slug | Jaeger LL2 (155 ₽) | — |
+| .410/65 000 Magnum buckshot (Lots of Ammo) | Jaeger LL3 (165 ₽) | — |
+| .410/76 flechette (Lots of Ammo) | Jaeger LL3 (210 ₽) | — |
+| .410/76 AP-410 armor-piercing slug (Lots of Ammo) | Jaeger LL4 (310 ₽) | — |
+| .410/76 FRAG-410 (Lots of Ammo) | Jaeger LL4 (960 ₽) | — |
 
 The .410/65 shells fit the ATI Omni, the Raging Judge and the Bailiff. The longer .410/76 shells fit only the two revolvers.
+
+The four .410 rounds from Lots of Ammo fit by the same rule: the Magnum 000 buckshot (.410/65) fits all three guns; the AP-410 slug, the flechette and the FRAG-410 (.410/76) fit only the two revolvers. Jaeger sells them at LL3 and LL4.
 
 
 ### Workbench Crafts
@@ -388,6 +395,7 @@ Make-Shotguns-Great-Again/
 | Resource | URL |
 |---|---|
 | WTT-CommonLib | https://github.com/GrooveypenguinX/WTT-CommonLib |
+| Lots of Ammo | https://github.com/viniHNS/Lots-of-Ammo |
 | SPT Server C# | https://github.com/SP-Tushonka/server-csharp |
 | Server Mod Examples | https://github.com/SP-Tushonka/server-mod-examples |
 | SPT Wiki — Modding Resources | https://wiki.sp-tushonka.com/en/modding/Modding_Resources |

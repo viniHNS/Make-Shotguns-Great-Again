@@ -97,7 +97,9 @@
             "filters": [
               {
                 "Filter": [
-                  "5e87114fe2db31558c75a120"
+                  "5e87114fe2db31558c75a120",
+                  "5eeb2ff5ea4f8b73c827350b",
+                  "55d48a634bdc2d8b2f8b456a"
                 ],
                 "Shift": 0
               }

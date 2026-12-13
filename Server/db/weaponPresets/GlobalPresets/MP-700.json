@@ -1,0 +1,37 @@
+{
+  "8ca3f857a7720f73dce24ca7": {
+    "_id": "8ca3f857a7720f73dce24ca7",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "MP-700",
+    "_encyclopedia": "6910e86bbcb9218635891ae2",
+    "_parent": "cb838a858ebbbcf8932d8bc4",
+    "_items": [
+      {
+        "_id": "cb838a858ebbbcf8932d8bc4",
+        "_tpl": "6910e86bbcb9218635891ae2",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "7a78682a9694f385de3f38a7",
+        "_tpl": "6910e8d90b57259e9dd34f78",
+        "parentId": "cb838a858ebbbcf8932d8bc4",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "3152e72181795e00e625cd94",
+        "_tpl": "611a31ce5b7ffe001b4649d1",
+        "parentId": "cb838a858ebbbcf8932d8bc4",
+        "slotId": "mod_stock"
+      }
+    ]
+  }
+}

@@ -17,14 +17,15 @@ public record ModMetadata : IModMetadata
     public string ModGuid { get; init; } = "com.vinihns.makeshotgunsgreatagain";
     public string Name { get; init; } = "Make Shotguns Great Again";
     public string Author { get; init; } = "ViniHNS";
-    public SemanticVersioning.Version Version { get; init; } = new("1.21.0");
+    public SemanticVersioning.Version Version { get; init; } = new("1.22.0");
     public Range SptVersion { get; init; } = new("~4.1.6");
     public string License { get; init; } = "MIT";
     public bool HasPrepatcher { get; init; } = false;
 
     public Dictionary<string, Range>? ModDependencies { get; init; } = new()
     {
-        { "com.wtt.commonlib", new Range("~3.0.6") }
+        { "com.wtt.commonlib", new Range("~3.0.6") },
+        { "com.vinihns.lotsofammo", new Range("~2.0.1") }
     };
 
     public string? Url { get; init; } = "https://github.com/viniHNS/Make-Shotguns-Great-Again";

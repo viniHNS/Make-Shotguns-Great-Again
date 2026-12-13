@@ -87,6 +87,25 @@
           },
           "_proto": "55d30c4c4bdc2db4468b457e",
           "_required": true
+        },
+        {
+          "_id": "a599f9ed9ce0ccc18cc299f7",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount",
+          "_parent": "1eaefce0d760a85eae1ac887",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "55d48a634bdc2d8b2f8b456a",
+                  "60785ce5132d4d12c81fd918"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
         }
       ],
       "Chambers": [
