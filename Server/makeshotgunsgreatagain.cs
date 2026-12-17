@@ -56,6 +56,7 @@ public class Mod(
     private const string KS23_TPL = "5e848cc2988a8701445df1e8";
     private const string KS23_WIRE_STOCK_TPL = "5e848dc4e4dbc5266a4ec63d";
     private const string KS23_LEO_ADAPTER_TPL = "6b21e5ee2c93a540a2a71e82";
+    private const string KS23_SPRUT_TPL = "6b21e5eef751ccc69cdb63b4";
     private const string MP153_TPL = "56dee2bdd2720bc8328b4567";
     private const string BARRIKADA_SLUG_TPL = "5e85aa1a988a8701445df1f5";
 
@@ -824,8 +825,17 @@ public class Mod(
         // Add the new slot to the new list
         ks23Slots.Add(CreateSlot("mod_mount", "665c88a09a8a1cfbe59cd8d2", ks23.Id,
             ["55d48a634bdc2d8b2f8b456a"]));
+        // Sprut mount over the magazine tube, on the weapon like the MP-153 (the 3-shell cap conflicts with it).
+        ks23Slots.Add(CreateSlot("mod_mount_000", "6b23da36eaec924aa351b820", ks23.Id,
+            [KS23_SPRUT_TPL]));
         // Assign the updated list back to the properties
         ks23.Properties.Slots = ks23Slots;
+
+        // Same model as the game's, plus the mod_mount_000 point for the Sprut mount.
+        if (ks23.Properties.Prefab != null)
+        {
+            ks23.Properties.Prefab.Path = "weapon_toz_ks23m_23x75_container.bundle";
+        }
 
         if (ks23WireStock.Properties.Prefab != null)
         {

@@ -41,26 +41,6 @@
           },
           "_proto": "5748538b2459770af276a261"
         }
-      ],
-      "Slots": [
-        {
-          "_id": "6b21e5ee6922f623773418e0",
-          "_mergeSlotWithChildren": false,
-          "_name": "mod_mount",
-          "_parent": "6b21c61005d12ba9f4617936",
-          "_props": {
-            "filters": [
-              {
-                "Filter": [
-                  "6b21e5eef751ccc69cdb63b4"
-                ],
-                "Shift": 0
-              }
-            ]
-          },
-          "_proto": "55d30c4c4bdc2db4468b457e",
-          "_required": false
-        }
       ]
     },
     "locales": {

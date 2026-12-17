@@ -140,7 +140,7 @@ Completing a quest unlocks its purchase offer; the trader loyalty requirement st
 | KS-23 23x75 480mm barrel (KS-23M and KS-23S; not with the 6-shell or 8-shell magazine) | Mechanic LL2 (7,000 ₽; limit 5) |
 | KS-23 23x75 880mm barrel (KS-23M and KS-23S) | Mechanic LL3 (12,000 ₽; limit 5) |
 | KS-23 Mesa Tactical LEO stock adapter (KS-23M and KS-23S; takes AR stocks and pistol grips) | Mechanic LL1 (2,600 ₽; limit 3) |
-| Delta-Tek Sprut mount for KS-23 (on the 6-shell and 8-shell magazines) | Jaeger LL2 (2,800 ₽; limit 4) |
+| Delta-Tek Sprut mount for KS-23 (KS-23M and KS-23S, with the 6-shell or 8-shell magazine) | Jaeger LL2 (2,800 ₽; limit 4) |
 | Benelli M3 Keymod Handguard | Mechanic LL2 (8,013 ₽) |
 | MP-153 12ga competition 13-shell magazine | Mechanic LL3 (6,003 ₽) |
 | SOK-12 12/76 Alliance Armament 30-round magazine | Mechanic LL3 (27,996 ₽) |

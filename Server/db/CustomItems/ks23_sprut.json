@@ -9,7 +9,10 @@
         "path": "mount_ks23_deltatech_sprut.bundle",
         "rcid": ""
       },
-      "Weight": 0.11
+      "Weight": 0.11,
+      "ConflictingItems": [
+        "5f647d9f8499b57dc40ddb93"
+      ]
     },
     "locales": {
       "en": {

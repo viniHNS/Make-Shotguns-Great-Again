@@ -124,6 +124,24 @@
           },
           "_proto": "55d30c4c4bdc2db4468b457e",
           "_required": false
+        },
+        {
+          "_id": "6b23da36048020e4e175547f",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_000",
+          "_parent": "d6f4775ed6deafe2706de0d7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b21e5eef751ccc69cdb63b4"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
         }
       ],
       "Chambers": [
