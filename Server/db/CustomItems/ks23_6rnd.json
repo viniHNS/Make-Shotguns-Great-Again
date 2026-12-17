@@ -14,6 +14,10 @@
       "Ergonomics": -10,
       "Width": 2,
       "Height": 1,
+      "ConflictingItems": [
+        "5e848d1c264f7c180b5e35a9",
+        "6b21c610f14789bfbb953c7f"
+      ],
       "Cartridges": [
         {
           "_id": "6910ec0e4b89f60fa45c2d03",
@@ -35,6 +39,26 @@
             ]
           },
           "_proto": "6910ec1337fac26f6cfbfe31"
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "6b21e5ee2a5b4247a3b17f63",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount",
+          "_parent": "6910ebc01b0a1cfdd5877581",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b21e5eef751ccc69cdb63b4"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
         }
       ]
     },

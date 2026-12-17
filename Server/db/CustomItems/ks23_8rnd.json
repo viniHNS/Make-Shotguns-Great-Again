@@ -1,0 +1,110 @@
+{
+  "6b21c61005d12ba9f4617936": {
+    "itemTplToClone": "5f647d9f8499b57dc40ddb93",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "8shellks23.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.75,
+      "MalfunctionChance": 0.3,
+      "Ergonomics": -13,
+      "Width": 3,
+      "Height": 1,
+      "ConflictingItems": [
+        "5e848d1c264f7c180b5e35a9",
+        "5e848d2eea0a7c419c2f9bfd",
+        "6b21c610f14789bfbb953c7f"
+      ],
+      "Cartridges": [
+        {
+          "_id": "6b21c610926c0ee342e99410",
+          "_max_count": 8,
+          "_name": "cartridges",
+          "_parent": "6b21c61005d12ba9f4617936",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5e85aa1a988a8701445df1f5",
+                  "5e85aac65505fa48730d8af2",
+                  "5e85a9a6eacf8c039e4e2ac1",
+                  "5f647f31b6238e5dd066e196",
+                  "5e85a9f4add9fe03027d9bf1",
+                  "5f647fd3f6e4ab66c82faed6"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "6b21e5ee6922f623773418e0",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount",
+          "_parent": "6b21c61005d12ba9f4617936",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b21e5eef751ccc69cdb63b4"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "KS-23M 23x75 8-shell extended magazine",
+        "shortName": "KS-23Mx8",
+        "description": "An extended 8-shell magazine tube for KS-23M 23x75mm shells, secured to the barrel by a clamp with a sling swivel. Only fits the 880mm barrel."
+      },
+      "po": {
+        "name": "Tubo alimentador estendido de 8 munições KS-23M 23mm",
+        "shortName": "KS-23Mx8",
+        "description": "Tubo alimentador estendido de 8 munições para KS-23M 23mm, preso ao cano por uma braçadeira com argola de bandoleira. Só encaixa no cano de 880mm."
+      },
+      "ru": {
+        "name": "Удлинённый магазин на 8 патронов 23x75 для КС-23М",
+        "shortName": "КС-23Мx8",
+        "description": "Удлинённый трубчатый магазин на 8 патронов 23x75мм для КС-23М, закреплённый на стволе хомутом с антабкой. Устанавливается только со стволом 880мм."
+      }
+    },
+    "fleaPriceRoubles": 7020,
+    "handbookPriceRoubles": 4680,
+    "addtoSecureFilters": true,
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_magazine"
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "6b21c610af8c17684e35a278": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 20
+          },
+          "barters": [
+            {
+              "count": 6500,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

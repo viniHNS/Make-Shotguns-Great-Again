@@ -55,6 +55,7 @@ public class Mod(
     private const string BENELLI_M3_TPL = "6259b864ebedf17603599e88";
     private const string KS23_TPL = "5e848cc2988a8701445df1e8";
     private const string KS23_WIRE_STOCK_TPL = "5e848dc4e4dbc5266a4ec63d";
+    private const string KS23_LEO_ADAPTER_TPL = "6b21e5ee2c93a540a2a71e82";
     private const string MP153_TPL = "56dee2bdd2720bc8328b4567";
     private const string BARRIKADA_SLUG_TPL = "5e85aa1a988a8701445df1f5";
 
@@ -73,6 +74,7 @@ public class Mod(
 
     private const string MP155_ULTIMA_HANDGUARD_TPL = "606ee5c81246154cad35d65e";
     private const string SPRM_RAIL_MOUNT_TPL = "55d48a634bdc2d8b2f8b456a";
+    private const string KOMZ_RUSAK_TPL = "65f05b9d39dab9e9ec049cfd";
     private const string ETMI_019_RAIL_TPL = "5dfe14f30b92095fd441edaf";
 
     // IDs for special case weapons
@@ -428,6 +430,30 @@ public class Mod(
         {
             LogDebug($"Could not find KS-23 ({KS23_TPL}) or its wire stock ({KS23_WIRE_STOCK_TPL}) to modify.");
         }
+
+        // The SPRM mount and the KOMZ Rusak sit on the same spot of the KS-23 receiver (KS-23M and KS-23S).
+        if (items.TryGetValue(SPRM_RAIL_MOUNT_TPL, out var sprmMount) && items.TryGetValue(KOMZ_RUSAK_TPL, out var rusak))
+        {
+            AddMutualConflict(sprmMount, rusak);
+        }
+        else
+        {
+            LogDebug($"Could not find SPRM mount ({SPRM_RAIL_MOUNT_TPL}) or KOMZ Rusak ({KOMZ_RUSAK_TPL}) to make them conflict.");
+        }
+    }
+
+    /// <summary>
+    /// Makes two items refuse to be mounted on the same weapon. New sets, because cloned items may share the old ones.
+    /// </summary>
+    private static void AddMutualConflict(TemplateItem a, TemplateItem b)
+    {
+        if (a.Properties == null || b.Properties == null)
+        {
+            return;
+        }
+
+        a.Properties.ConflictingItems = new HashSet<MongoId>(a.Properties.ConflictingItems ?? []) { b.Id };
+        b.Properties.ConflictingItems = new HashSet<MongoId>(b.Properties.ConflictingItems ?? []) { a.Id };
     }
 
     /// <summary>
@@ -780,6 +806,17 @@ public class Mod(
         if (magazineFilter != null)
         {
             magazineFilter.Add(new MongoId("6910ebc01b0a1cfdd5877581"));
+        }
+
+        // The KS-23 LEO adapter is added here rather than through addtoModSlots, which would also put it on the M870.
+        var stockFilter = ks23.Properties.Slots.FirstOrDefault(s => s.Name == "mod_stock")?.Properties?.Filters?.FirstOrDefault()?.Filter;
+        if (stockFilter != null)
+        {
+            stockFilter.Add(new MongoId(KS23_LEO_ADAPTER_TPL));
+        }
+        else
+        {
+            LogDebug("Could not find the KS-23 mod_stock slot to add the LEO adapter.");
         }
 
         // Create a new list from the existing slots

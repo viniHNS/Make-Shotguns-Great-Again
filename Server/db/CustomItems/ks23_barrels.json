@@ -1,0 +1,134 @@
+{
+  "6b21c610f14789bfbb953c7f": {
+    "itemTplToClone": "5e848d1c264f7c180b5e35a9",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "barrel_ks23_480mm_23x75.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.86,
+      "Ergonomics": -3,
+      "Recoil": -3,
+      "Velocity": 1.2,
+      "CenterOfImpact": 0.8,
+      "ShotgunDispersion": 1.67,
+      "Width": 3,
+      "Height": 1,
+      "ExtraSizeLeft": 1,
+      "ConflictingItems": [
+        "6910ebc01b0a1cfdd5877581",
+        "6b21c61005d12ba9f4617936"
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "KS-23 23x75 480mm barrel",
+        "shortName": "KS23 480mm",
+        "description": "A cut-down 480mm barrel for the KS-23 23x75mm shotgun, trimmed flush with the magazine tube cap. The front sight was moved back to the new muzzle."
+      },
+      "po": {
+        "name": "Cano 480mm para KS-23 23x75mm",
+        "shortName": "480mm KS23 23mm",
+        "description": "Cano encurtado de 480mm para KS-23 23x75mm, cortado rente à tampa do tubo alimentador. A massa de mira foi recuada para a nova boca."
+      },
+      "ru": {
+        "name": "Ствол 480мм для КС-23 23x75",
+        "shortName": "КС23 480мм",
+        "description": "Укороченный ствол длиной 480мм для ружья КС-23 23x75мм, обрезанный вровень с затычкой магазина. Мушка перенесена к новому дульному срезу."
+      }
+    },
+    "fleaPriceRoubles": 7560,
+    "handbookPriceRoubles": 5040,
+    "addtoSecureFilters": true,
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_barrel"
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "6b21c610e95cbd85aaef859b": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 5
+          },
+          "barters": [
+            {
+              "count": 7000,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6b21c610437967f34043413b": {
+    "itemTplToClone": "5e848d2eea0a7c419c2f9bfd",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "barrel_ks23_880mm_23x75.bundle",
+        "rcid": ""
+      },
+      "Weight": 1.53,
+      "Ergonomics": -16,
+      "Recoil": -12,
+      "Velocity": 3.3,
+      "CenterOfImpact": 0.3,
+      "ShotgunDispersion": 1.05,
+      "Width": 6,
+      "Height": 1,
+      "ExtraSizeLeft": 3
+    },
+    "locales": {
+      "en": {
+        "name": "KS-23 23x75 880mm barrel",
+        "shortName": "KS23 880mm",
+        "description": "An extended 880mm barrel for the KS-23 23x75mm shotgun. The extra length adds muzzle velocity and accuracy at the cost of weight and handling."
+      },
+      "po": {
+        "name": "Cano 880mm para KS-23 23x75mm",
+        "shortName": "880mm KS23 23mm",
+        "description": "Cano estendido de 880mm para KS-23 23x75mm. O comprimento extra aumenta a velocidade e a precisão, ao custo de peso e manuseio."
+      },
+      "ru": {
+        "name": "Ствол 880мм для КС-23 23x75",
+        "shortName": "КС23 880мм",
+        "description": "Удлинённый ствол длиной 880мм для ружья КС-23 23x75мм. Дополнительная длина повышает начальную скорость и кучность ценой массы и эргономики."
+      }
+    },
+    "fleaPriceRoubles": 12960,
+    "handbookPriceRoubles": 8640,
+    "addtoSecureFilters": true,
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_barrel"
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "6b21c61043411dc80d30a6d1": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 5
+          },
+          "barters": [
+            {
+              "count": 12000,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

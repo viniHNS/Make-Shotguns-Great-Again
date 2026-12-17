@@ -1361,6 +1361,54 @@
         {
             "key": "dracarys12_tex_r3.bundle",
             "dependencyKeys": []
+        },
+        {
+            "key": "barrel_ks23_480mm_23x75.bundle",
+            "dependencyKeys": [
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "assets/systems/effects/smoke.bundle",
+                "cubemaps",
+                "shaders",
+                "assets/content/items/mods/barrels/barrel_ks23_510mm_23x75.bundle"
+            ]
+        },
+        {
+            "key": "barrel_ks23_880mm_23x75.bundle",
+            "dependencyKeys": [
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "assets/systems/effects/smoke.bundle",
+                "cubemaps",
+                "shaders",
+                "assets/content/items/mods/barrels/barrel_ks23_700mm_23x75.bundle"
+            ]
+        },
+        {
+            "key": "8shellks23.bundle",
+            "dependencyKeys": [
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "cubemaps",
+                "shaders",
+                "assets/content/weapons/ks23/textures/client_assets.bundle",
+                "assets/content/items/mods/magazines/mag_ks23_toz_ks23_std_23x75_3.bundle"
+            ]
+        },
+        {
+            "key": "mount_ks23_deltatech_sprut.bundle",
+            "dependencyKeys": [
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "cubemaps",
+                "shaders",
+                "assets/content/items/mods/mounts/mount_mr133_deltatech_sprut.bundle"
+            ]
+        },
+        {
+            "key": "stock_ks23_mesa_leo_stock_adapter.bundle",
+            "dependencyKeys": [
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "cubemaps",
+                "shaders",
+                "assets/content/items/mods/stocks/stock_870_mesa_leo_stock_adapter.bundle"
+            ]
         }
     ]
 }

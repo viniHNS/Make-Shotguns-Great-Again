@@ -1,0 +1,54 @@
+{
+  "6b21e5ee2c93a540a2a71e82": {
+    "itemTplToClone": "5ae35b315acfc4001714e8b0",
+    "parentId": "55818a594bdc2db9688b456a",
+    "handbookParentId": "5b5f757486f774093e6cb507",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "stock_ks23_mesa_leo_stock_adapter.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.4
+    },
+    "locales": {
+      "en": {
+        "name": "KS-23 Mesa Tactical LEO stock adapter",
+        "shortName": "KS23 LEO",
+        "description": "A version of Mesa Tactical's Telescoping Stock Conversion Kit with a reshaped front, made for the receiver of the KS-23 23x75mm shotgun. Replaces the standard buttstock with an adapter that accepts AR style collapsible stocks and pistol grips."
+      },
+      "po": {
+        "name": "Adaptador de coronha Mesa Tactical LEO para KS-23",
+        "shortName": "KS23 LEO",
+        "description": "Versão do kit de conversão de coronha telescópica da Mesa Tactical com a frente refeita para o receptor da escopeta KS-23 23x75mm. Substitui a coronha padrão por um adaptador que aceita coronhas retráteis e empunhaduras compatíveis com AR."
+      },
+      "ru": {
+        "name": "Переходник Mesa Tactical \"LEO\" для КС-23",
+        "shortName": "КС23 LEO",
+        "description": "Вариант комплекта Mesa Tactical для переоборудования телескопических прикладов с изменённой передней частью под ствольную коробку ружья КС-23 23x75мм. Заменяет штатный приклад адаптером, служащим для установки прикладов для систем AR и пистолетных рукояток."
+      }
+    },
+    "fleaPriceRoubles": 2590,
+    "handbookPriceRoubles": 2590,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "6b21e5ee7b53a81bb25e48ba": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 2600,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "6b21e5eef751ccc69cdb63b4": {
+    "itemTplToClone": "55d48ebc4bdc2d8c2f8b456c",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mount_ks23_deltatech_sprut.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.11
+    },
+    "locales": {
+      "en": {
+        "name": "Delta-Tek Sprut mount for KS-23",
+        "shortName": "Sprut KS23",
+        "description": "A version of the Delta-Tek Sprut mount with a wider clamp, made for the magazine tubes of the KS-23 23x75mm shotgun. Installs on the 6-shell and 8-shell extended magazine tubes, right in front of the barrel clamp. Features 3 Weaver mounts for installation of additional devices."
+      },
+      "po": {
+        "name": "Trilho Delta-tek Sprut para KS-23",
+        "shortName": "Sprut KS23",
+        "description": "Versão do trilho Delta-tek Sprut com braçadeira mais larga, feita para os tubos alimentadores da escopeta KS-23 23x75mm. Instala nos tubos de 6 e de 8 munições, logo à frente da braçadeira do cano. Possui 3 suportes Weaver para conexão de dispositivos adicionais."
+      },
+      "ru": {
+        "name": "Крепление Дельта-Тек \"Спрут\" для КС-23",
+        "shortName": "Спрут КС23",
+        "description": "Вариант кронштейна Дельта-Тек \"Спрут\" с увеличенным хомутом под трубчатые магазины ружья КС-23 23x75мм. Устанавливается на магазины на 6 и 8 патронов сразу перед хомутом ствола. Имеет 3 направляющих Weaver для крепления дополнительного оборудования."
+      }
+    },
+    "fleaPriceRoubles": 12800,
+    "handbookPriceRoubles": 2670,
+    "addtoSecureFilters": true,
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "6b21e5eebadf4bd466a83732": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 4
+          },
+          "barters": [
+            {
+              "count": 2800,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
