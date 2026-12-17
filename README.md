@@ -4,7 +4,7 @@
 
 Shotguns done right for SPT 4.1.6: better vanilla shotguns, new guns, attachments and ammo, Dragon's Breath sparks, and a malfunction overhaul.
 
-![Version](https://img.shields.io/badge/version-1.22.0-orange?style=flat)
+![Version](https://img.shields.io/badge/version-1.23.0-orange?style=flat)
 ![SPT](https://img.shields.io/badge/SPT-4.1.6-blue?style=flat)
 ![WTT-CommonLib](https://img.shields.io/badge/WTT--CommonLib-3.0.6-purple?style=flat)
 ![Lots of Ammo](https://img.shields.io/badge/Lots%20of%20Ammo-2.0.1-yellow?style=flat)
@@ -26,7 +26,8 @@ Shotguns done right for SPT 4.1.6: better vanilla shotguns, new guns, attachment
 
 - **Benelli M3**: semi-auto mode tuned to match the other semi-auto shotguns (MP-153, MP-155).
 - **Saiga-12K**: takes most AK handguards.
-- **KS-23M**: takes the Kiba Arms SPRM rail mount and the AK GP-25 recoil pad.
+- **KS-23M**: takes the Kiba Arms SPRM rail mount and the AK GP-25 recoil pad, plus the new KS-23 [barrels, 8-shell magazine, LEO stock adapter and Sprut mount](#new-attachments).
+- **Kiba Arms SPRM and KOMZ Rusak**: can't be mounted together, since both sit on the same spot of the KS-23 receiver.
 - **MTs-255**: takes the ETMI-019 and Kiba Arms SPRM rail mounts.
 - **Mossberg 590A1**: takes the Kiba Arms SPRM rail mount and a new [threaded barrel](#new-attachments) for chokes and suppressors.
 - **MP-18 (7.62x54R)**: takes a new [threaded barrel](#new-attachments) for muzzle brakes and suppressors.
@@ -48,7 +49,7 @@ Shotguns done right for SPT 4.1.6: better vanilla shotguns, new guns, attachment
 
 **New content**
 
-- 24 [guns](#new-guns), 99 [attachments](#new-attachments) and 20 [ammo items](#new-ammo), available through traders and Workbench crafts where applicable.
+- 24 [guns](#new-guns), 104 [attachments](#new-attachments) and 20 [ammo items](#new-ammo), available through traders and Workbench crafts where applicable.
 - Names and descriptions in English, Portuguese and Russian.
 - Six quests: three Skier jobs unlock the VR80 builds, and Jaeger's Hunter's Dream unlocks the new .700 Nitro loads.
 - Scavs can spawn with the MP-12 and MP-700 and load FRAG-12, Hellfire and .700 Nitro rounds. Tagilla can load Hellfire.
@@ -135,6 +136,11 @@ Completing a quest unlocks its purchase offer; the trader loyalty requirement st
 |---|---|
 | Mossberg 590A1 12ga 508mm threaded barrel | Mechanic LL2 (15,500 ₽) |
 | KS-23M 23x75 6-shell magazine (fits the KS-23M and the KS-23S) | Mechanic LL2 (4,600 ₽) |
+| KS-23M 23x75 8-shell extended magazine (fits the KS-23M and the KS-23S; 880mm barrel only) | Mechanic LL3 (6,500 ₽; limit 20) |
+| KS-23 23x75 480mm barrel (KS-23M and KS-23S; not with the 6-shell or 8-shell magazine) | Mechanic LL2 (7,000 ₽; limit 5) |
+| KS-23 23x75 880mm barrel (KS-23M and KS-23S) | Mechanic LL3 (12,000 ₽; limit 5) |
+| KS-23 Mesa Tactical LEO stock adapter (KS-23M and KS-23S; takes AR stocks and pistol grips) | Mechanic LL1 (2,600 ₽; limit 3) |
+| Delta-Tek Sprut mount for KS-23 (on the 6-shell and 8-shell magazines) | Jaeger LL2 (2,800 ₽; limit 4) |
 | Benelli M3 Keymod Handguard | Mechanic LL2 (8,013 ₽) |
 | MP-153 12ga competition 13-shell magazine | Mechanic LL3 (6,003 ₽) |
 | SOK-12 12/76 Alliance Armament 30-round magazine | Mechanic LL3 (27,996 ₽) |
